@@ -47,6 +47,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 
 - [Introdução](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/introducao): Hierarquia de políticas (estratégico/tático/operacional), patch management, hardening com baselines CIS, IRM/GRC, vulnerabilidades de infraestrutura e score de segurança.
 - [Políticas de Segurança](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/politicas-de-seguranca-da-informacao): As políticas fundamentais — hardening, patch management, desenvolvimento seguro, pentest, governança contínua e tratamento de incidentes — e conformidade regulatória (Bacen, PCI-DSS, SOC 2, BSM).
+- [Análise de Vulnerabilidades](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/analise-de-vulnerabilidades-em-aplicacoes): Política de pentest em aplicações — elegibilidade, requisitos (homologação, massa de dados, collection Insomnia), exceções, testes por ambiente e tratamento em produção.
 
 ## Fontes oficiais
 
