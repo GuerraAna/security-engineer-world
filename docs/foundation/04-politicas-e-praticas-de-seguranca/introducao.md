@@ -1,11 +1,11 @@
 ---
 sidebar_position: 1
-title: "Políticas e Práticas de Segurança"
-sidebar_label: "📜 Políticas e práticas"
-description: Estrutura hierárquica de políticas de segurança, patch management, hardening com baselines, gestão integrada de riscos (IRM) e score de segurança
+title: "Introdução às Políticas e Práticas de Segurança"
+sidebar_label: "📖 Introdução"
+description: Introdução ao bloco — estrutura hierárquica de políticas de segurança, patch management, hardening com baselines, gestão integrada de riscos (IRM) e score de segurança
 ---
 
-# Políticas e Práticas de Segurança
+# Introdução às Políticas e Práticas de Segurança
 
 :::note Origem do conteúdo
 Notas de estudo sobre cultura de segurança — como políticas, normas e procedimentos se organizam em hierarquia, e como isso aterrissa em patch management, hardening, gestão de vulnerabilidades e score de segurança.

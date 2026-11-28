@@ -45,7 +45,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 
 ### 04 — Políticas e Práticas de Segurança
 
-- [Políticas e Práticas](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/politicas-e-praticas): Hierarquia de políticas (estratégico/tático/operacional), patch management, hardening com baselines CIS, IRM/GRC, vulnerabilidades de infraestrutura e score de segurança.
+- [Introdução](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/introducao): Hierarquia de políticas (estratégico/tático/operacional), patch management, hardening com baselines CIS, IRM/GRC, vulnerabilidades de infraestrutura e score de segurança.
 
 ## Fontes oficiais
 
