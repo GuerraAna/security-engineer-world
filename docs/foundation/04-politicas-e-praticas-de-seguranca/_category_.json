@@ -1,0 +1,10 @@
+{
+  "label": "📜 04 · Políticas e Práticas de Segurança",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "title": "04 — Políticas e Práticas de Segurança",
+    "description": "Quarto bloco da Foundation: cultura de segurança via políticas hierárquicas, patch management, hardening, gestão integrada de riscos (IRM) e score de segurança.",
+    "slug": "/foundation/politicas-e-praticas-de-seguranca"
+  }
+}
