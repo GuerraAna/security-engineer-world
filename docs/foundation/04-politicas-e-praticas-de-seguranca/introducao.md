@@ -99,7 +99,7 @@ Consolida indicadores de segurança num placar — processado periodicamente (ex
 
 | Termo | Significado |
 |---|---|
-| Identificador de sistema | Código que identifica o ativo interno (a "sigla" do sistema) |
+| Identificador de sistema | Código que identifica o ativo dentro da organização |
 | CMDB | Inventário de dispositivos de tecnologia |
 | Catálogo de tecnologia | Softwares homologados e obsoletos da organização |
 | Back level | Versão de SO/software obsoleta |
