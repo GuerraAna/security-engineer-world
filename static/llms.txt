@@ -54,6 +54,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ### 05 — Introdução a Produtos de Segurança
 
 - [DefectDojo](https://guerraana.github.io/security-engineer-world/docs/foundation/produtos-de-seguranca/defectdojo): Catálogo de aplicações com identificador único — cadastro manual/via pipeline, questionários de risco e requisitos, ativação com aprovação e integração com scanners.
+- [Questionário de Risco](https://guerraana.github.io/security-engineer-world/docs/foundation/produtos-de-seguranca/questionario-de-risco): As 16 perguntas que classificam o risco de uma aplicação — motivação do atacante, facilidade de exploração, monitoramento, impacto financeiro e reputacional.
 
 ## Fontes oficiais
 
