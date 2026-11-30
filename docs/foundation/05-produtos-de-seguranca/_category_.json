@@ -1,0 +1,10 @@
+{
+  "label": "🧰 05 · Introdução a Produtos de Segurança",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "title": "05 — Introdução a Produtos de Segurança",
+    "description": "Quinto bloco da Foundation: produtos e plataformas de segurança na prática — catálogo de aplicações, RBAC, questionários de risco e requisitos, ativação e integração com scanners.",
+    "slug": "/foundation/produtos-de-seguranca"
+  }
+}

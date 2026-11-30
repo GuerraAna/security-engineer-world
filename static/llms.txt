@@ -51,6 +51,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Desenvolvimento Seguro](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/desenvolvimento-seguro): Política de desenvolvimento seguro — diretrizes agnósticas de stack, segurança de senhas, etapas obrigatórias (classificação + SAST) e subdocumentos por tecnologia.
 - [Patch e Hardening](https://guerraana.github.io/security-engineer-world/docs/foundation/politicas-e-praticas-de-seguranca/patch-hardening-e-incidentes): Patch management (scans mensais, SLAs por criticidade), compliance check de hardening (trimestral) e a política soberana de risco iminente (war rooms) — ferramentas GRC e conformidade (BC, CVM, PCI, ISO 27002).
 
+### 05 — Introdução a Produtos de Segurança
+
+- [DefectDojo](https://guerraana.github.io/security-engineer-world/docs/foundation/produtos-de-seguranca/defectdojo): Catálogo de aplicações com identificador único — cadastro manual/via pipeline, questionários de risco e requisitos, ativação com aprovação e integração com scanners.
+
 ## Fontes oficiais
 
 - OWASP: https://owasp.org
