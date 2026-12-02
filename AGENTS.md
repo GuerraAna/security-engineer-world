@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Documentação pessoal de estudos de Security Engineering, organizada pelas
-etapas de um treinamento (Foundation → Trainee → Expert → Master, até 2028).
+etapas de uma trilha de estudos (Foundation → Trainee → Expert → Master, até 2028).
 Site estático com [Docusaurus](https://docusaurus.io). Conteúdo defensivo e
 educacional — técnicas de ataque aparecem no contexto de detecção/defesa.
 
@@ -24,7 +24,7 @@ npm run typecheck  # checa TS
 
 ## Convenções de conteúdo (docs/)
 
-- Cada pasta em `docs/` = uma etapa do treinamento (ordem via `_category_.json`)
+- Cada pasta em `docs/` = uma etapa da trilha (ordem via `_category_.json`)
 - Níveis futuros não têm pasta — ficam "locked" no array `segments` em
   `src/pages/index.tsx` até a etapa começar
 - Páginas usam `sidebar_label` com emoji; título limpo no `title`

@@ -35,7 +35,7 @@ const segments: Segment[] = [
     title: 'Trainee',
     to: '/docs/trainee',
     focus: '???',
-    description: 'Segunda etapa do treinamento. Desbloqueia ao concluir a Foundation.',
+    description: 'Segunda etapa da trilha. Desbloqueia ao concluir a Foundation.',
     locked: true,
   },
   {
@@ -43,7 +43,7 @@ const segments: Segment[] = [
     title: 'Expert',
     to: '/docs/expert',
     focus: '???',
-    description: 'Terceira etapa do treinamento. Desbloqueia ao concluir a Trainee.',
+    description: 'Terceira etapa da trilha. Desbloqueia ao concluir a Trainee.',
     locked: true,
   },
   {
@@ -51,7 +51,7 @@ const segments: Segment[] = [
     title: 'Master',
     to: '/docs/master',
     focus: '???',
-    description: 'Etapa final do treinamento. Desbloqueia ao concluir a Expert.',
+    description: 'Etapa final da trilha. Desbloqueia ao concluir a Expert.',
     locked: true,
   },
 ];

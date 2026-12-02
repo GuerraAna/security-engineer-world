@@ -340,7 +340,7 @@
   color: var(--ifm-color-emphasis-700);
 }
 
-/* Nível bloqueado: "carta virada" até a etapa do treinamento começar */
+/* Nível bloqueado: "carta virada" até a etapa da trilha começar */
 .cardLocked {
   cursor: not-allowed;
   opacity: 0.75;
