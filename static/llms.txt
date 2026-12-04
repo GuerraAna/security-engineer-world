@@ -62,6 +62,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ### 06 — Testes de Penetração
 
 - [Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/pentest): Teste de penetração — perfis (pentester × offensive security), contratação e escopos (caixa preta × cinza), execução, relatórios e a evolução para o modelo contínuo no DevSecOps.
+- [Solicitação de Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/solicitacao-e-motivos): Processo de solicitação — tickets, aprovação, orçamento, tipos de teste (cego × acesso mínimo), escopo por objetivo e os motivadores segurança real × compliance (ISO, PCI, SOC 2).
 
 ## Fontes oficiais
 
