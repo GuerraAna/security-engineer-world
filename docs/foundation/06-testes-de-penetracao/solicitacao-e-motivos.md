@@ -2,7 +2,7 @@
 sidebar_position: 2
 title: "Solicitação e Motivos para Pentest"
 sidebar_label: "🎫 Solicitação de Pentest"
-description: Como se solicita um pentest — self-service × manual, tickets, aprovação e orçamento — e os dois motivadores: segurança real e compliance (ISO 27001, PCI-DSS, SOC 2)
+description: "Como se solicita um pentest — self-service × manual, tickets, aprovação e orçamento — e os dois motivadores: segurança real e compliance (ISO 27001, PCI-DSS, SOC 2)"
 ---
 
 # Solicitação e Motivos para Pentest
