@@ -1,0 +1,10 @@
+{
+  "label": "🗡️ 06 · Testes de Penetração",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "title": "06 — Testes de Penetração",
+    "description": "Sexto bloco da Foundation: pentest — conceito, perfis, contratação e escopos, execução, relatórios e a evolução para o modelo contínuo integrado ao desenvolvimento.",
+    "slug": "/foundation/testes-de-penetracao"
+  }
+}

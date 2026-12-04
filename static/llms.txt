@@ -59,6 +59,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Qualys VMDR](https://guerraana.github.io/security-engineer-world/docs/foundation/produtos-de-seguranca/qualys-vmdr): Gestão de vulnerabilidades de infraestrutura — CVE × QID, compliance check por baselines CIS, correlação GRC + CMDB para atribuição e cobertura via agentes.
 - [Cloud Custodian](https://guerraana.github.io/security-engineer-world/docs/foundation/produtos-de-seguranca/cloud-custodian): Guardrails automatizados em nuvem — políticas de conformidade em tempo real, Golden Images, arquitetura AWS (EventBridge/Lambda) e baseline de segurança.
 
+### 06 — Testes de Penetração
+
+- [Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/pentest): Teste de penetração — perfis (pentester × offensive security), contratação e escopos (caixa preta × cinza), execução, relatórios e a evolução para o modelo contínuo no DevSecOps.
+
 ## Fontes oficiais
 
 - OWASP: https://owasp.org
