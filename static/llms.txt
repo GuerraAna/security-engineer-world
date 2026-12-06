@@ -77,6 +77,15 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Missão 04 — Confidential Document: o diretório esquecido](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-04-diretorio-exposto): Descobrir a pasta `/ftp/` sem link, explorar o directory listing e baixar documentos confidenciais — forced browsing, CWE-548, OWASP A05, wordlists de recon por tecnologia e ffuf.
 - [Missão 05 — Poison Null Byte: enganando o filtro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-05-poison-null-byte): Bypassar o filtro de extensão do `/ftp/` com `%2500` (null byte) e baixar `.bak`/`.gg` bloqueados — CWE-626, divergência de interpretação entre camadas, double encoding e a pista do Nested Easter Egg.
 
+### Desafios Juice Shop (score board completo)
+
+- [Nível 1 ⭐ (13)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-1-uma-estrela): aquecimento — recon, endpoints esquecidos, validações só no frontend, meta-desafios.
+- [Nível 2 ⭐⭐ (19)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-2-duas-estrelas): OSINT em fotos, credenciais vazadas, senhas fracas, prompt injection, reflected XSS.
+- [Nível 3 ⭐⭐⭐ (27)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-3-tres-estrelas): mass assignment, IDOR na escrita, SQLi UNION, CSRF, XXE, uploads, CAPTCHA bypass.
+- [Nível 4 ⭐⭐⭐⭐ (26)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-4-quatro-estrelas): null byte, NoSQL injection, XSS via header, CSP bypass, typosquatting, steganografia.
+- [Nível 5 ⭐⭐⭐⭐⭐ (21)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-5-cinco-estrelas): JWT `alg:none`, 2FA bypass, passkeys, desserialização insegura, XXE DoS, supply chain.
+- [Nível 6 ⭐⭐⭐⭐⭐⭐ (12)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-6-seis-estrelas): SSTi, SSRF, RCE, alg confusion RS256→HS256, race condition, paywall client-side.
+
 ## Fontes oficiais
 
 - OWASP: https://owasp.org

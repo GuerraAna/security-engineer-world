@@ -1,0 +1,10 @@
+{
+  "label": "🏆  Desafios Juice Shop",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "Desafios — Juice Shop Score Board",
+    "description": "Guia dos 118 desafios do OWASP Juice Shop organizados por dificuldade (⭐ a ⭐⭐⭐⭐⭐⭐) — cada um com objetivo, conceito explicado em linguagem simples e caminho de resolução.",
+    "slug": "/laboratorio/desafios"
+  }
+}
