@@ -76,6 +76,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Missão 03 — DOM XSS: JavaScript na busca](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-03-dom-xss): Injetar `<iframe src="javascript:alert(`xss`)">` no campo de busca e executar código no browser — DOM XSS, CWE-79, OWASP A03, sanitização, innerHTML × textContent, CSP e o fragment `#` que o servidor nunca vê.
 - [Missão 04 — Confidential Document: o diretório esquecido](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-04-diretorio-exposto): Descobrir a pasta `/ftp/` sem link, explorar o directory listing e baixar documentos confidenciais — forced browsing, CWE-548, OWASP A05, wordlists de recon por tecnologia e ffuf.
 - [Missão 05 — Poison Null Byte: enganando o filtro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-05-poison-null-byte): Bypassar o filtro de extensão do `/ftp/` com `%2500` (null byte) e baixar `.bak`/`.gg` bloqueados — CWE-626, divergência de interpretação entre camadas, double encoding e a pista do Nested Easter Egg.
+- [Missão 06 — Register Admin: você se promove](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-06-register-admin): Mass assignment — adicionar `"role":"admin"` ao body do `POST /api/Users` e nascer admin — CWE-915, A01/API3 BOPLA e defesa por allowlist de campos.
 
 ### Desafios Juice Shop (score board completo)
 
