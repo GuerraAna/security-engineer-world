@@ -91,6 +91,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Missão 07 — Payback Time: a loja te deve dinheiro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-07-payback-time): Falha de lógica de negócio — `quantity` negativa no `PUT /api/BasketItems` gera total negativo e a loja paga o cliente — CWE-840, OWASP A04, validação sintática × semântica e a allowlist `noUpdate` que protege campos mas não valores.
 - [Missão 08 — Forged Review: assinando como outro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-08-forged-review): Trocar o `author` no `PUT /rest/products/reviews` e publicar em nome do admin — identidade declarada × autenticada, API3 BOPLA e a família "campo do cliente ≠ verdade".
 - [Missão 09 — Login Bender: SQLi direcionado](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-09-login-bender): `bender@juice-sh.op'--` comenta a checagem de senha — CWE-89, SQLi via formulário, e a anatomia da sessão (sessionStorage por aba × cookie server-side).
+- [Missão 10 — Christmas Special: o produto escondido](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-10-christmas-special): UNION-based SQLi na busca (`qwert')) UNION SELECT * FROM Products--`) revela produtos com `deletedAt` — recon via erro, enumeração de colunas e POST na API para colocar o item na cesta.
 
 ### Desafios Juice Shop (score board completo)
 
