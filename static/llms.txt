@@ -88,6 +88,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Missão 04 — Confidential Document: o diretório esquecido](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-04-diretorio-exposto): Descobrir a pasta `/ftp/` sem link, explorar o directory listing e baixar documentos confidenciais — forced browsing, CWE-548, OWASP A05, wordlists de recon por tecnologia e ffuf.
 - [Missão 05 — Poison Null Byte: enganando o filtro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-05-poison-null-byte): Bypassar o filtro de extensão do `/ftp/` com `%2500` (null byte) e baixar `.bak`/`.gg` bloqueados — CWE-626, divergência de interpretação entre camadas, double encoding e a pista do Nested Easter Egg.
 - [Missão 06 — Register Admin: você se promove](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-06-register-admin): Mass assignment — adicionar `"role":"admin"` ao body do `POST /api/Users` e nascer admin — CWE-915, A01/API3 BOPLA e defesa por allowlist de campos.
+- [Missão 07 — Payback Time: a loja te deve dinheiro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-07-payback-time): Falha de lógica de negócio — `quantity` negativa no `PUT /api/BasketItems` gera total negativo e a loja paga o cliente — CWE-840, OWASP A04, validação sintática × semântica e a allowlist `noUpdate` que protege campos mas não valores.
 
 ### Desafios Juice Shop (score board completo)
 
