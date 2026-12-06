@@ -11,6 +11,10 @@ description: Os 19 desafios de duas estrelas do Juice Shop — cada um com objet
 **O que é** (objetivo simples) · **vocabulário** (siglas explicadas) · **como resolver**. ✅ = missão completa em [Exercícios](/docs/laboratorio/exercicios/).
 :::
 
+:::warning Ambiente Docker — desafios bloqueados
+**18 desafios aparecem "bloqueados" no score board** quando o Juice Shop roda em container (nosso setup). Marcados aqui com 🔒 — veja [Desafios bloqueados no Docker](#-desafios-bloqueados-no-docker) no fim da página para a lista completa e como destravar.
+:::
+
 ## ✅ View Basket
 
 Ler a cesta de outro usuário trocando o id — [Missão 02 completa](/docs/laboratorio/exercicios/missao-02-idor-no-basket).
@@ -74,7 +78,7 @@ Login como admin via SQLi — [Missão 01 completa](/docs/laboratorio/exercicios
 
 **Vocabulário:** **B2B** = business-to-business — integração empresa-a-empresa. "Descontinuada" = substituída por uma nova, mas a velha continua respondendo.
 
-**Como resolver:** o endpoint `/b2b/v2` aceita uploads de arquivos (XML) — o frontend novo não usa, mas ele responde. Envie um POST de upload para `/b2b/v2` com um arquivo XML qualquer. ⚠️ Aviso do próprio desafio: *potencialmente harmful* — esse endpoint é a porta para os desafios de XXE depois.
+**Como resolver:** o endpoint `/b2b/v2` aceita uploads de arquivos (XML) — o frontend novo não usa, mas ele responde. Envie um POST de upload para `/b2b/v2` com um arquivo XML qualquer. 🔒 **Bloqueado no Docker** — esse endpoint é a porta para os desafios de XXE (também bloqueados).
 
 ## Misplaced IaC Files
 
@@ -134,11 +138,28 @@ Login como admin via SQLi — [Missão 01 completa](/docs/laboratorio/exercicios
 
 **Como resolver:** a página do NFT (`/#/nft`) e seus requests deixam vazar a seed/private key da carteira (nos JS/respostas). Importe-a numa wallet (MetaMask) → tome posse → resolvido. A lição: seed em código = seed pública.
 
-## Reflected XSS
+## Reflected XSS 🔒
 
-**O que é:** XSS **refletido** — o payload sai do request e volta refletido na resposta da mesma página (diferente do DOM, que fica só no browser).
+**O que é:** XSS **refletido** — o payload sai do request e volta refletido **pelo servidor** na resposta HTML (diferente do DOM, que nunca chega ao servidor).
 
-**Como resolver:** página **Track Order** — o parâmetro `id` reflete na tela. Acesse `/#/track-result?id=<iframe src="javascript:alert('xss')">` ou cole o iframe no campo de tracking. ⚠️ "Potentially harmful" — pode derrubar sua instância; recarregue se travar.
+**Como resolver (teoria):** `GET /rest/track-order/{id}` retorna HTML com o id refletido — `http://localhost:3000/rest/track-order/<iframe src="javascript:alert('xss')">` executa.
+
+**Por que está bloqueado no Docker:** em ambiente container, o rota sanitiza o id com `id.replace(/[^\w-]+/g, '')` — só passam letras/números/`_`/`-`. Observado no lab: `<iframe src="javascript:alert('xss')">` voltou como `iframesrcjavascriptalertxss`. O motivo do bloqueio é de segurança **meta**: uma instância pública com esse endpoint ligado vira **refletor de XSS** para atacar terceiros — e RCE/XXE/DoS prejudicam quem hospeda (Heroku, Gitpod). Localmente, `localhost` + container + VM (Colima) = risco prático zero; a regra é **nunca expor o lab à rede**.
+
+## 🔒 Desafios bloqueados no Docker
+
+18 desafios são desabilitados quando o Juice Shop roda em container (flag `disabledEnv`). Categorias: XSS refletido (o servidor vira refletor), RCE/DoS (prejudica o host), XXE/LFI (lê arquivos do host), SSTi (executa código no servidor). Com os 18 travados, **o teto do lab é 100/118**.
+
+**Destravando (opcional):** reinicie o container com override — **⚠️ zera o progresso** (o banco é recriado):
+
+```bash
+docker stop juice-shop && docker rm juice-shop
+docker run -d --name juice-shop -p 3000:3000 \
+  -e 'NODE_CONFIG={"challenges":{"safetyOverride":true}}' \
+  bkimminich/juice-shop
+```
+
+Alternativa sem container: `npx @owasp-juice/juice-shop` (Node nativo — nada desabilita, progresso persiste em `juiceshop.sqlite` local).
 
 ## O que anotar depois
 
