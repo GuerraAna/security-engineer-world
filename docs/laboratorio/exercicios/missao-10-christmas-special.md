@@ -57,14 +57,16 @@ A resposta traz todos os produtos — procure `"deletedAt"` preenchido:
 {"id":10,"name":"Christmas Super-Surprise-Box (2014 Edition)","deletedAt":"2014-..."}
 ```
 
-### 4 — Colocar na cesta pela API
+### 4 — Colocar na cesta **e concluir o pedido**
 
 ```http title="A UI nunca mostra — a API aceita"
 POST /api/BasketItems
 {"ProductId":10,"BasketId":6,"quantity":1}
 ```
 
-`201` → `/#/basket` → o Christmas Special aparece → desafio resolvido ✓
+`201` → `/#/basket` → o Christmas Special aparece. ⚠️ **Mas não basta**: a descrição do desafio pede *"order"* — precisa **fechar o checkout** (adicionar saldo na `/#/wallet` se faltar) → só aí o desafio resolve ✓
+
+A lição: o Juice Shop marca quando o **efeito se completa**, não o acesso — mesmo critério do Payback Time.
 
 ## Erros comuns na estrada
 
