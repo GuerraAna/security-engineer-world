@@ -65,6 +65,16 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Solicitação de Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/solicitacao-e-motivos): Processo de solicitação — tickets, aprovação, orçamento, tipos de teste (cego × acesso mínimo), escopo por objetivo e os motivadores segurança real × compliance (ISO, PCI, SOC 2).
 - [Bug Bounty](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/pentest-e-bug-bounty): Bug bounty como alternativa ao pentest — modelo, recompensas por criticidade, vantagens, limitações (maturidade, compliance, NDA) e complementaridade entre as abordagens.
 
+## Laboratório
+
+- [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
+
+### Exercícios
+
+- [Missão 01 — Primeiro Intercept: SQLi no Login](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-01-intercept-e-sqli): Capturar o POST de login no Burp (Intercept × HTTP history), reenviar via Repeater com `' OR 1=1--` e obter token de admin — CWE-89, OWASP A03, anatomia do JWT, sessionStorage no DevTools e os três findings de uma resposta só.
+- [Missão 02 — IDOR: a cesta de outro usuário](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-02-idor-no-basket): Trocar o id no path de `GET /rest/basket/N` no Repeater e ler a cesta alheia — IDOR, OWASP A01 Broken Access Control, autenticação × autorização e defesa por ownership no servidor.
+- [Missão 03 — DOM XSS: JavaScript na busca](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-03-dom-xss): Injetar `<iframe src="javascript:alert(`xss`)">` no campo de busca e executar código no browser — DOM XSS, CWE-79, OWASP A03, sanitização, innerHTML × textContent e CSP.
+
 ## Fontes oficiais
 
 - OWASP: https://owasp.org

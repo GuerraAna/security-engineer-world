@@ -1,0 +1,10 @@
+{
+  "label": "🎯  Exercícios",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "title": "Exercícios",
+    "description": "Exercícios guiados no laboratório local — interceptação de tráfego, exploração de vulnerabilidades e o olhar de defesa de cada técnica.",
+    "slug": "/laboratorio/exercicios"
+  }
+}

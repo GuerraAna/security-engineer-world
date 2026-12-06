@@ -1,0 +1,10 @@
+{
+  "label": "🧪  Laboratório",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "Laboratório",
+    "description": "Ambiente local de prática — Burp Suite, OWASP ZAP, Juice Shop e ferramentas de linha de comando — com exercícios guiados que conectam a teoria da trilha à exploração e à defesa de vulnerabilidades.",
+    "slug": "/laboratorio"
+  }
+}

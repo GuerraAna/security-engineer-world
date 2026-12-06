@@ -28,6 +28,8 @@ Cada etapa da trilha é uma pasta em `docs/` e um segmento na sidebar. Dentro de
 - **"O que anotar depois"**: checklist do que revisar/aprofundar
 - **"Referências oficiais"**: links canônicos ao final de toda página
 
+Em paralelo às etapas, o módulo **Laboratório** (`docs/laboratorio/`) documenta o ambiente local de prática — Burp Suite, OWASP ZAP, Juice Shop — e os exercícios guiados que aplicam a teoria de cada bloco.
+
 :::tip Convenção deste guia
 Conteúdo aqui é defensivo e educacional: entender ataques para saber defender. Ferramentas e técnicas aparecem no contexto de detecção, prevenção e hardening.
 :::
