@@ -66,6 +66,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Solicitação de Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/solicitacao-e-motivos): Processo de solicitação — tickets, aprovação, orçamento, tipos de teste (cego × acesso mínimo), escopo por objetivo e os motivadores segurança real × compliance (ISO, PCI, SOC 2).
 - [Bug Bounty](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/pentest-e-bug-bounty): Bug bounty como alternativa ao pentest — modelo, recompensas por criticidade, vantagens, limitações (maturidade, compliance, NDA) e complementaridade entre as abordagens.
 
+### 07 — Autenticação e Controle de Acesso
+
+- [Secret Management](https://guerraana.github.io/security-engineer-world/docs/foundation/autenticacao-e-controle-de-acesso/secret-management): Gerenciamento de segredos pela ótica de acesso — autenticação da aplicação no cofre (AD/IdP), políticas granulares, rotação automática e comparação com métodos manuais.
+
 ### Revisão e Simulado (04 + 05 + 06)
 
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.

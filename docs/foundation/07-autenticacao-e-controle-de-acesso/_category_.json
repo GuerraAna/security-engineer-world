@@ -1,0 +1,10 @@
+{
+  "label": "🔑 07 · Autenticação e Controle de Acesso",
+  "position": 9,
+  "link": {
+    "type": "generated-index",
+    "title": "07 — Autenticação e Controle de Acesso",
+    "description": "Sétimo bloco da Foundation: autenticação, identidade e controle de acesso — de secret management e cofres a políticas granulares e rotação de credenciais.",
+    "slug": "/foundation/autenticacao-e-controle-de-acesso"
+  }
+}
