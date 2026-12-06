@@ -102,15 +102,15 @@ Teste também os arquivos de `/ftp/quarantine/` — a subpasta guarda mais desaf
   </TabItem>
   <TabItem value="defesa" label="🛡️ Defesa — como corrige">
 
+- Validar **o path resolvido** (após todos os decodes), nunca a string crua
+- **Allowlist de arquivos permitidos** > filtro de extensão — e arquivos sensíveis nem deveriam estar no webroot (vide Missão 04)
+- Rejeitar `%00`/bytes de controle no input — servidor bem configurado já retorna 400
+
 ```ts title="✅ Valide o caminho resolvido, não a string do request"
 const safe = path.resolve(FTP_DIR, filename);      // resolve %00, ../, encoding
 if (!safe.startsWith(FTP_DIR + path.sep)) return res.sendStatus(403);
 if (!ALLOWED.has(safe)) return res.sendStatus(403); // allowlist de ARQUIVOS
 ```
-
-- Validar **o path resolvido** (após todos os decodes), nunca a string crua
-- **Allowlist de arquivos permitidos** > filtro de extensão — e arquivos sensíveis nem deveriam estar no webroot (vide Missão 04)
-- Rejeitar `%00`/bytes de controle no input — servidor bem configurado já retorna 400
 
   </TabItem>
 </Tabs>
