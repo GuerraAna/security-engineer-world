@@ -75,6 +75,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Missão 02 — IDOR: a cesta de outro usuário](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-02-idor-no-basket): Trocar o id no path de `GET /rest/basket/N` no Repeater e ler a cesta alheia — IDOR, OWASP A01 Broken Access Control, autenticação × autorização e defesa por ownership no servidor.
 - [Missão 03 — DOM XSS: JavaScript na busca](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-03-dom-xss): Injetar `<iframe src="javascript:alert(`xss`)">` no campo de busca e executar código no browser — DOM XSS, CWE-79, OWASP A03, sanitização, innerHTML × textContent, CSP e o fragment `#` que o servidor nunca vê.
 - [Missão 04 — Confidential Document: o diretório esquecido](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-04-diretorio-exposto): Descobrir a pasta `/ftp/` sem link, explorar o directory listing e baixar documentos confidenciais — forced browsing, CWE-548, OWASP A05, wordlists de recon por tecnologia e ffuf.
+- [Missão 05 — Poison Null Byte: enganando o filtro](https://guerraana.github.io/security-engineer-world/docs/laboratorio/exercicios/missao-05-poison-null-byte): Bypassar o filtro de extensão do `/ftp/` com `%2500` (null byte) e baixar `.bak`/`.gg` bloqueados — CWE-626, divergência de interpretação entre camadas, double encoding e a pista do Nested Easter Egg.
 
 ## Fontes oficiais
 
