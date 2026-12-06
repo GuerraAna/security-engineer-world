@@ -39,8 +39,9 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Conceitos e Exemplos](https://guerraana.github.io/security-engineer-world/docs/foundation/classificacao-de-risco/conceitos-e-exemplos): Classificação de risco — probabilidade × impacto × criticidade do ativo, SLAs de correção e risco aceitável.
 - [DefectDojo e SD Elements](https://guerraana.github.io/security-engineer-world/docs/foundation/classificacao-de-risco/defectdojo-e-sd-elements): Gestão de riscos — DefectDojo (open source) centraliza achados com SLA; SD Elements estrutura threat modeling e compliance.
 
-### Revisão e Simulado
+### Revisão e Simulado (01 + 02 + 03)
 
+- [Resumo (01-02-03)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado/resumo-01-02-03): Revisão dos blocos 01–03 — tríade CID, vulnerabilidade × ameaça × risco, CWE/CVE/CVSS, tratamento de risco, shift left, threat modeling, testes de segurança, classificação de risco e SLAs.
 - [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado/quiz-40-questoes): Simulado de revisão cobrindo os blocos 01–03 — Fundamentos, Shift Left e Classificação de Risco — com gabarito comentado.
 
 ### 04 — Políticas e Práticas de Segurança
@@ -64,6 +65,11 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/pentest): Teste de penetração — perfis (pentester × offensive security), contratação e escopos (caixa preta × cinza), execução, relatórios e a evolução para o modelo contínuo no DevSecOps.
 - [Solicitação de Pentest](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/solicitacao-e-motivos): Processo de solicitação — tickets, aprovação, orçamento, tipos de teste (cego × acesso mínimo), escopo por objetivo e os motivadores segurança real × compliance (ISO, PCI, SOC 2).
 - [Bug Bounty](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-de-penetracao/pentest-e-bug-bounty): Bug bounty como alternativa ao pentest — modelo, recompensas por criticidade, vantagens, limitações (maturidade, compliance, NDA) e complementaridade entre as abordagens.
+
+### Revisão e Simulado (04 + 05 + 06)
+
+- [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
+- [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/quiz-40-questoes): Simulado de revisão cobrindo os blocos 04–06 — Políticas e Práticas, Produtos de Segurança e Testes de Penetração — com gabarito comentado.
 
 ## Laboratório
 

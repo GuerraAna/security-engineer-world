@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 title: "Quiz de Revisão — 40 Questões"
 sidebar_label: "📝  Quiz — 40 Questões"
 description: Simulado de 40 questões cobrindo os blocos 01–03 — Fundamentos de Segurança, Shift Left e Classificação de Risco — com gabarito comentado
