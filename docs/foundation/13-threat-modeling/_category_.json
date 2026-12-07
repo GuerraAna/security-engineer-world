@@ -1,0 +1,10 @@
+{
+  "label": "🧩 13 · Threat Modeling",
+  "position": 18,
+  "link": {
+    "type": "generated-index",
+    "title": "13 — Threat Modeling",
+    "description": "Décimo terceiro bloco da Foundation: modelagem de ameaças na prática — o Four Question Framework de Adam Shostack, aplicável a cada sprint.",
+    "slug": "/foundation/threat-modeling"
+  }
+}

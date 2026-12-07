@@ -95,6 +95,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [DAST](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/dast): Teste dinâmico no post-build — caixa preta via HTTP, autenticação como pré-requisito, políticas e perfis, pipeline CI/CD, specs para APIs e DAST × pentest.
 - [IAST](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/iast): Teste interativo — agente no servidor durante o QA; caixa cinza, contexto de runtime, menos falsos positivos e descoberta de superfícies não exercitadas.
 
+### 13 — Threat Modeling
+
+- [Shostack's 4 Questions](https://guerraana.github.io/security-engineer-world/docs/foundation/threat-modeling/four-question-framework): O Four Question Framework — modelagem de ameaças simples e ágil em 4 perguntas (o quê, o que pode dar errado, mitigações, suficiência), aplicável a cada sprint.
+
 ### Revisão e Simulado (04 + 05 + 06)
 
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
