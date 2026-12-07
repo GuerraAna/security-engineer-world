@@ -78,6 +78,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ### 09 — Tratamento de Logs e Observabilidade
 
 - [Monitoramento de Aplicações](https://guerraana.github.io/security-engineer-world/docs/foundation/logs-e-observabilidade/monitoramento-de-aplicacoes): Logs + observabilidade — os 5W do log de qualidade, thresholds e automação de alertas, retenção, rastreabilidade entre camadas e centralização via SIEM.
+- [Logs Inteligentes](https://guerraana.github.io/security-engineer-world/docs/foundation/logs-e-observabilidade/logs-inteligentes): Boas práticas — stack ELK, dashboards e respostas automáticas, monitoramento × observabilidade, logs como dado sensível (mascaramento) e ataques contra logs (log flooding).
 
 ### Revisão e Simulado (04 + 05 + 06)
 
