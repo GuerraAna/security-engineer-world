@@ -1,0 +1,10 @@
+{
+  "label": "📡 09 · Tratamento de Logs e Observabilidade",
+  "position": 11,
+  "link": {
+    "type": "generated-index",
+    "title": "09 — Tratamento de Logs e Observabilidade",
+    "description": "Nono bloco da Foundation: logs e observabilidade — qualidade de log (5W), thresholds e automação de alertas, retenção, rastreabilidade entre camadas e centralização via SIEM.",
+    "slug": "/foundation/logs-e-observabilidade"
+  }
+}
