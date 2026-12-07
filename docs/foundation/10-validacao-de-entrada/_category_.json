@@ -1,0 +1,10 @@
+{
+  "label": "🧹 10 · Validação de Entrada",
+  "position": 12,
+  "link": {
+    "type": "generated-index",
+    "title": "10 — Validação de Entrada",
+    "description": "Décimo bloco da Foundation: validação de entradas como defesa primária — tipos de validação, sanitização × validação, front × back e os inputs não-óbvios.",
+    "slug": "/foundation/validacao-de-entrada"
+  }
+}

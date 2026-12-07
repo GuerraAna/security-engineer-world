@@ -80,6 +80,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Monitoramento de Aplicações](https://guerraana.github.io/security-engineer-world/docs/foundation/logs-e-observabilidade/monitoramento-de-aplicacoes): Logs + observabilidade — os 5W do log de qualidade, thresholds e automação de alertas, retenção, rastreabilidade entre camadas e centralização via SIEM.
 - [Logs Inteligentes](https://guerraana.github.io/security-engineer-world/docs/foundation/logs-e-observabilidade/logs-inteligentes): Boas práticas — stack ELK, dashboards e respostas automáticas, monitoramento × observabilidade, logs como dado sensível (mascaramento) e ataques contra logs (log flooding).
 
+### 10 — Validação de Entrada
+
+- [Validação de Entradas](https://guerraana.github.io/security-engineer-world/docs/foundation/validacao-de-entrada/validacao-de-entradas): Validação como defesa primária — tipos (semântica, formato, negócio), sanitização × validação, front × back e inputs não-óbvios (arquivos, logs, APIs, second order).
+
 ### Revisão e Simulado (04 + 05 + 06)
 
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
