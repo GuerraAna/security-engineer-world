@@ -93,6 +93,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Fundamentos de SAST](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/fundamentos-de-sast): Análise estática sem execução — scan full × incremental, gatilhos de full obrigatório, perda de contexto, validação × sanitização e falsos positivos/negativos.
 - [Presets e Queries](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/presets-e-queries): Direcionando o scan SAST — presets como conjuntos de regras, queries por linguagem, override para zerar falsos positivos e alinhamento com threat modeling.
 - [DAST](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/dast): Teste dinâmico no post-build — caixa preta via HTTP, autenticação como pré-requisito, políticas e perfis, pipeline CI/CD, specs para APIs e DAST × pentest.
+- [IAST](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/iast): Teste interativo — agente no servidor durante o QA; caixa cinza, contexto de runtime, menos falsos positivos e descoberta de superfícies não exercitadas.
 
 ### Revisão e Simulado (04 + 05 + 06)
 
