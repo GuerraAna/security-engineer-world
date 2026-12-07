@@ -89,6 +89,11 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
 - [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/quiz-40-questoes): Simulado de revisão cobrindo os blocos 04–06 — Políticas e Práticas, Produtos de Segurança e Testes de Penetração — com gabarito comentado.
 
+### Revisão e Simulado (07 + 08 + 09)
+
+- [Resumo (07-08-09)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-07-08-09/resumo): Revisão dos blocos 07–09 — secret management e rotação, autenticação × autorização (fatores, 401 × 403, tokens), documentação contínua e mínimo viável, 5W dos logs, thresholds, SIEM × ELK e log flooding.
+- [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-07-08-09/quiz-40-questoes): Simulado de revisão cobrindo os blocos 07–09 — Autenticação e Controle de Acesso, Documentação Eficaz e Logs e Observabilidade — com gabarito comentado.
+
 ## Laboratório
 
 - [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
