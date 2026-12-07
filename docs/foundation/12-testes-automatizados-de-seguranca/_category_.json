@@ -1,0 +1,10 @@
+{
+  "label": "🔬 12 · Testes Automatizados de Segurança",
+  "position": 16,
+  "link": {
+    "type": "generated-index",
+    "title": "12 — Testes Automatizados de Segurança",
+    "description": "Décimo segundo bloco da Foundation: testes automatizados de segurança no pipeline — SAST, tipos de scan (full × incremental), validação × sanitização e falsos positivos.",
+    "slug": "/foundation/testes-automatizados-de-seguranca"
+  }
+}

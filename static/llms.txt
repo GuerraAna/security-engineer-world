@@ -88,6 +88,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 
 - [Introdução à Criptografia](https://guerraana.github.io/security-engineer-world/docs/foundation/criptografia/introducao): Criptografia aplicada — nunca inventar algoritmos, usar soluções homologadas; dados sensíveis e LGPD, trânsito × descanso, reversível × hash e seleção de campos.
 
+### 12 — Testes Automatizados de Segurança
+
+- [Fundamentos de SAST](https://guerraana.github.io/security-engineer-world/docs/foundation/testes-automatizados-de-seguranca/fundamentos-de-sast): Análise estática sem execução — scan full × incremental, gatilhos de full obrigatório, perda de contexto, validação × sanitização e falsos positivos/negativos.
+
 ### Revisão e Simulado (04 + 05 + 06)
 
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
