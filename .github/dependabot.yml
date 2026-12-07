@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # Actions pinadas por SHA — o dependabot mantém SHA + comentário de versão
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns:
+          - '*'
+
+  # CVEs da toolchain de build — watch no @docusaurus/* até sair release fixada
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      docusaurus:
+        patterns:
+          - '@docusaurus/*'

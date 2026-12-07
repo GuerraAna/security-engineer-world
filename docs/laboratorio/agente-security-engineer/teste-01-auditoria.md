@@ -70,6 +70,10 @@ Um relatório bom também documenta o que **não** tem problema — e o agente l
 4. Pinar as 5 actions por SHA + Dependabot para `github-actions`
 5. Mover `@docusaurus/*` para `devDependencies` — o site publica arquivos estáticos; nada em `dependencies` é runtime, e `npm audit --omit=dev` passa a refletir a superfície real (zero)
 
+:::success Remediação aplicada
+Todos os quick wins foram aplicados neste repositório: permissões escopadas por job + `timeout-minutes` + SHA pinning em `deploy.yml`, `dependabot.yml` (npm + github-actions), todas as dependências em `devDependencies` (`npm audit --omit=dev` = **0 vulns**), `npm audit fix` executado (27 → 23 vulns, só a cadeia `@docusaurus/*` sem fix upstream) e fonte Press Start 2P self-hosted em `src/css/fonts/` (zero request ao Google). A armadilha do `--force` está documentada no `AGENTS.md`.
+:::
+
 ## Avaliação do agente — o que funcionou
 
 | Critério | Resultado |

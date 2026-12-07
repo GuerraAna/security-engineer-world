@@ -20,6 +20,10 @@ npm run build      # build de produção — rodar antes de commitar para valida
                    # mascara falhas do build (usar `> /tmp/build.log` ou nada)
 npm run serve      # serve o build localmente
 npm run typecheck  # checa TS
+npm audit fix      # só non-breaking — NUNCA `npm audit fix --force`:
+                   # regride @docusaurus/core para 3.7.0 (piora, não corrige).
+                   # CVEs da cadeia @docusaurus/* ficam abertas até release
+                   # fixada — dependabot monitora semanalmente
 ```
 
 ## Convenções de conteúdo (docs/)
