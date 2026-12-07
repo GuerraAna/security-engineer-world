@@ -19,3 +19,9 @@ updates:
       docusaurus:
         patterns:
           - '@docusaurus/*'
+      # react e react-dom precisam subir juntos — bumps separados quebram o
+      # peer dep (react-dom@X exige react@^X) e falham o npm ci
+      react:
+        patterns:
+          - 'react'
+          - 'react-dom'
