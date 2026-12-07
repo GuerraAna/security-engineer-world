@@ -71,6 +71,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Secret Management](https://guerraana.github.io/security-engineer-world/docs/foundation/autenticacao-e-controle-de-acesso/secret-management): Gerenciamento de segredos pela ótica de acesso — autenticação da aplicação no cofre (AD/IdP), políticas granulares, rotação automática e comparação com métodos manuais.
 - [Autenticação e Autorização](https://guerraana.github.io/security-engineer-world/docs/foundation/autenticacao-e-controle-de-acesso/autenticacao-e-autorizacao): Fundamentos do controle de acesso — autenticação × autorização, fatores 2FA/MFA, tokens/JWT e expiração, autenticação mútua entre APIs e políticas de senha.
 
+### 08 — Documentação Eficaz de Projetos
+
+- [Documentação Eficaz](https://guerraana.github.io/security-engineer-world/docs/foundation/documentacao-eficaz-de-projetos/documentacao-eficaz): Documentação como ferramenta de segurança — mínimo viável (objetivo, stack, logs, responsável, DFD), custo de não documentar em incidentes e práticas de documentação contínua (README/SECURITY.md).
+
 ### Revisão e Simulado (04 + 05 + 06)
 
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
