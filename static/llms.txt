@@ -131,6 +131,12 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Nível 5 ⭐⭐⭐⭐⭐ (21)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-5-cinco-estrelas): JWT `alg:none`, 2FA bypass, passkeys, desserialização insegura, XXE DoS, supply chain.
 - [Nível 6 ⭐⭐⭐⭐⭐⭐ (12)](https://guerraana.github.io/security-engineer-world/docs/laboratorio/desafios/nivel-6-seis-estrelas): SSTi, SSRF, RCE, alg confusion RS256→HS256, race condition, paywall client-side.
 
+### Agente Security Engineer
+
+- [O Agente](https://guerraana.github.io/security-engineer-world/docs/laboratorio/agente-security-engineer/o-agente): Subagente customizado de AppSec no Devin CLI — objetivo, responsabilidades mapeadas ao papel real de SecEng, limites defensivos, arquitetura (perfil + skills /security-audit e /security-review) e formato de relatório.
+- [Anatomia dos Arquivos](https://guerraana.github.io/security-engineer-world/docs/laboratorio/agente-security-engineer/anatomia): Referência do formato — frontmatter de perfil de subagente e de skill, semântica de allowed-tools (restrição × auto-aprovação), locais de instalação e como iterar/estender.
+- [Teste 01 — Auditoria](https://guerraana.github.io/security-engineer-world/docs/laboratorio/agente-security-engineer/teste-01-auditoria): Primeiro teste real — auditoria do próprio site (27 CVEs na toolchain de build, hardening de CI/CD, quick wins) e avaliação da calibragem de severidade do agente.
+
 ## Fontes oficiais
 
 - OWASP: https://owasp.org

@@ -1,0 +1,10 @@
+{
+  "label": "🤖  Agente Security Engineer",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "title": "Agente Security Engineer",
+    "description": "Projeto prático — construção de um subagente de IA especializado em security engineering no Devin CLI: objetivo, responsabilidades, anatomia dos arquivos de definição e o primeiro teste real rodando uma auditoria neste próprio site.",
+    "slug": "/laboratorio/agente-security-engineer"
+  }
+}
