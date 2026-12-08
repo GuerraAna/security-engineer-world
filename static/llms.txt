@@ -108,6 +108,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Roubo de Celular e WhatsApp](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/roubo-de-celular-e-whatsapp): Fraude sem convencimento — aparelho roubado como chave, o limite da habitualidade, sequestro de conta por código SMS, falso perfil com foto pública e falsa venda online.
 - [Golpe da Maquininha e do Motoboy](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/golpe-da-maquininha-e-do-motoboy): Golpes físicos e híbridos — maquininha que mostra um valor e cobra outro (autenticação forte vira prova contra a vítima), falso advogado, falso motoboy, delivery falso e golpe do aniversário.
 - [Ataque na Bybit](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/ataque-na-bybit): O maior roubo de cripto (fev/2025, ~US$1,5 bi em ETH, Lazarus) — engenharia social contra desenvolvedores, supply chain comprometida via GitHub e por que multiassinatura não bastou.
+- [Como se Proteger](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/como-se-proteger): Os 3 pilares antifraude — prevenção (security by design), detecção em tempo real (ML 24×7, biometria comportamental, alertas na jornada) e remediação (a parte cara e difícil).
 
 ### Revisão e Simulado (04 + 05 + 06)
 
