@@ -103,6 +103,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 
 - [Introdução à Prevenção a Fraudes](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/introducao): A camada final da segurança — abordagem holística (técnica + psicologia + engenharia social), panorama do crime digital no Brasil e apps seguros × mal utilizados.
 - [Principais Golpes e Fraudes](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/principais-golpes-e-fraudes): O framework da engenharia social — falsa central de atendimento (URA e caller ID falsificados), falso investimento (48% quase caem — ANBIMA) e design anti-indução a erro.
+- [Phishing](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/phishing): A pescaria digital em massa — páginas falsas, urgência e campanhas reais como isca; psicologia do convencimento, fatores de autenticação e a fraqueza dos dados estáticos × RBA.
 
 ### Revisão e Simulado (04 + 05 + 06)
 
