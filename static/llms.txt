@@ -130,6 +130,12 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Resumo (13-14)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-13-14/resumo): Revisão dos blocos 13–14 — Four Question Framework de Shostack, ameaça × risco × vulnerabilidade, framework dos golpes, engenharia social, phishing, dados estáticos × RBA, funil do golpe, roubo de celular/WhatsApp, maquininha, Bybit (supply chain) e os 3 pilares antifraude.
 - [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-13-14/quiz-40-questoes): Simulado de revisão cobrindo os blocos 13–14 — Threat Modeling e Prevenção à Fraudes — com gabarito comentado.
 
+### Conclusão — Foundation
+
+- [Resumo Geral](https://guerraana.github.io/security-engineer-world/docs/foundation/conclusao/resumo-geral): Consolidação dos 14 blocos da trilha Foundation — fundamentos, shift left, risco, políticas, produtos, pentest, autenticação, documentação, logs, validação, criptografia, testes automatizados, threat modeling e fraudes.
+- [Simulado Final — 100 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/conclusao/quiz-100-questoes): Simulado abrangente da trilha com conteúdo externo (OWASP, MITRE ATT&CK, LGPD, kill chain) e gabarito comentado.
+- [Referências e Projetos](https://guerraana.github.io/security-engineer-world/docs/foundation/conclusao/referencias-e-projetos): Trilha hands-on pós-Foundation — Juice Shop, WebGoat, PortSwigger Academy, TryHackMe, labs de cloud/blue team, frameworks e certificações de entrada.
+
 ## Laboratório
 
 - [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
