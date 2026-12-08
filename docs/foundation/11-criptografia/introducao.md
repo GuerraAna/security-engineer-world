@@ -35,7 +35,7 @@ A **LGPD** norteia quais dados exigem proteção obrigatória.
 
 ### Em trânsito
 
-Dado indo de A para B — formulário de internet banking, pagamento PIX, chamada de API. Objetivo: **impedir que terceiros interceptem e leiam** durante a transmissão.
+Dado indo de A para B — formulário de checkout, pagamento PIX, chamada de API. Objetivo: **impedir que terceiros interceptem e leiam** durante a transmissão.
 
 ### Em descanso
 

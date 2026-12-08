@@ -79,7 +79,7 @@ Texto plano ou hardcoded é o pior cenário — e bots varrem `.env` e `web.conf
 
 ## Analogias
 
-- **Banco:** cada cliente (aplicação) acessa só sua conta — o banco garante autenticação, sigilo e separação
+- **Cofre de hotel:** cada hóspede (aplicação) abre só o próprio cofre — o sistema garante identidade, sigilo e separação
 - **Documento de identidade:** a aplicação apresenta a credencial (token) e o manager confere com o órgão emissor (AD, IdP)
 
 ## O que anotar depois

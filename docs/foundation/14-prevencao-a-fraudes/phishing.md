@@ -21,7 +21,7 @@ Diferente do golpe personalizado (falso funcionário), o phishing vai para **mil
 
 ## Objetivo e mecanismos
 
-**Alvo:** credenciais, dados bancários, dados de cartão.
+**Alvo:** credenciais, dados financeiros, dados de cartão.
 
 **Ferramentas:**
 
@@ -74,7 +74,7 @@ Dados de cartão são **estáticos e fáceis de obter** — e ainda servem de "a
 
 ## Como detectar
 
-- [ ] URL legítima? `cliente-banco.com.br` ≠ `banco.com.br`
+- [ ] URL legítima? `cliente-empresa.com.br` ≠ `empresa.com.br`
 - [ ] Domínio e remetente conferem?
 - [ ] Tom de urgência ou promessa boa demais?
 - [ ] O que está sendo pedido — e por quê?

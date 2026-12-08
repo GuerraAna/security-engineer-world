@@ -294,7 +294,7 @@ Proteger apenas um pilar deixa a organização exposta a outros tipos de impacto
 | Ativo | Perfil de proteção |
 |---|---|
 | **Página institucional pública** | Baixa exigência de confidencialidade (feita para todos), mas **integridade importante** — alterações divulgam informação falsa e prejudicam a imagem |
-| **Sistema bancário** | Níveis elevados nos três pilares: **C** para dados financeiros/pessoais, **I** para impedir alteração de saldos e transações, **D** para acesso aos serviços quando necessário |
+| **Sistema de pagamentos** | Níveis elevados nos três pilares: **C** para dados financeiros/pessoais, **I** para impedir alteração de saldos e transações, **D** para acesso aos serviços quando necessário |
 
 ### Fatores para definir controles
 

@@ -52,7 +52,7 @@ Aplicações são o **canal entre vítima e fraudador** — mesmo seguras, podem
 
 ## Impacto econômico
 
-- Estimativa: **~R$ 186 bilhões** perdidos em fraudes bancárias em 2024
+- Estimativa: **~R$ 186 bilhões** perdidos em fraudes digitais em 2024
 - Comparável a segmentos inteiros da economia (cassinos e apostas online)
 - Vulnerabilidade da sociedade = **lucratividade** do crime
 

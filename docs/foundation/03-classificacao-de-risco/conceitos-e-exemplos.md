@@ -60,7 +60,7 @@ Esses SLAs são exatamente os que alimentam os KPIs do bloco de [Gestão de Vuln
 
 ## O contexto do ativo muda tudo
 
-- **Internet Banking** com vulnerabilidade crítica → **risco alto**;
+- **App de pagamentos** com vulnerabilidade crítica → **risco alto**;
 - Aplicação **interna**, acesso difícil, controles fortes → risco pode ser **aceito** ou tratado com menos urgência.
 
 > A mesma vulnerabilidade produz riscos diferentes dependendo do ativo. **Probabilidade × impacto × criticidade** — nunca a falha isolada.
@@ -103,7 +103,7 @@ Risco aceito deve ser **decisão formal e documentada** — com justificativa, r
 
 ## Síntese
 
-> Classificar risco é transformar achado em **decisão**: probabilidade × impacto × criticidade do ativo geram a prioridade — e dela nascem os SLAs (24h / 7 dias / 30–60 dias). Contexto muda tudo: a mesma falha é crítica no Internet Banking e aceitável num sistema interno isolado. O objetivo é **equilíbrio** — proteger o que importa sem sufocar o que funciona.
+> Classificar risco é transformar achado em **decisão**: probabilidade × impacto × criticidade do ativo geram a prioridade — e dela nascem os SLAs (24h / 7 dias / 30–60 dias). Contexto muda tudo: a mesma falha é crítica no app de pagamentos e aceitável num sistema interno isolado. O objetivo é **equilíbrio** — proteger o que importa sem sufocar o que funciona.
 
 ## O que anotar depois
 

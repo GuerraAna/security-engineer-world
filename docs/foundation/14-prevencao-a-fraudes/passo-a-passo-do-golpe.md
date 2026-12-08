@@ -73,7 +73,7 @@ Lógica de e-commerce aplicada ao crime: a maioria cai fora no caminho — **que
 ## O número que resume
 
 :::danger >70% pela porta da frente
-Mais de 70% dos golpes bancários têm origem na **engenharia social** — manipulação psicológica que leva a vítima a agir contra o próprio interesse. Nenhuma tecnologia defende quem entrega a chave voluntariamente.
+Mais de 70% dos golpes digitais têm origem na **engenharia social** — manipulação psicológica que leva a vítima a agir contra o próprio interesse. Nenhuma tecnologia defende quem entrega a chave voluntariamente.
 :::
 
 ## Recomendações ao usuário

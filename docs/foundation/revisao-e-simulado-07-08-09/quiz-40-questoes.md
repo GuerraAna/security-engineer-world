@@ -442,7 +442,7 @@ description: Simulado de 40 questões cobrindo os blocos 07–09 — Autenticaç
 - a) Um usuário legítimo muito rápido — nenhuma ação necessária
 - b) Possível brute force ou automação maliciosa — respostas: bloqueio por IP, por país ou restrição por contexto de negócio
 - c) Erro de DNS — reiniciar o servidor web
-- d) Pico de vendas — aumentar a capacidade do banco
+- d) Pico de vendas — aumentar a capacidade do banco de dados
 
 <details>
 <summary>Gabarito</summary>
