@@ -99,6 +99,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 
 - [Shostack's 4 Questions](https://guerraana.github.io/security-engineer-world/docs/foundation/threat-modeling/four-question-framework): O Four Question Framework — modelagem de ameaças simples e ágil em 4 perguntas (o quê, o que pode dar errado, mitigações, suficiência), aplicável a cada sprint.
 
+### 14 — Prevenção à Fraudes
+
+- [Introdução à Prevenção a Fraudes](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/introducao): A camada final da segurança — abordagem holística (técnica + psicologia + engenharia social), panorama do crime digital no Brasil e apps seguros × mal utilizados.
+
 ### Revisão e Simulado (04 + 05 + 06)
 
 - [Resumo (04-05-06)](https://guerraana.github.io/security-engineer-world/docs/foundation/revisao-e-simulado-04-05-06/resumo): Revisão dos blocos 04–06 — hierarquia de políticas, patch × hardening × risco iminente, desenvolvimento seguro, DefectDojo/questionário de risco/SAST/Qualys/Cloud Custodian, e pentest × bug bounty.
