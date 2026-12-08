@@ -33,14 +33,14 @@ Menos pessoas com acesso = mais segurança — mas **não elimina** engenharia s
 
 ## A proteção que existia (e não bastou)
 
-- **Multiassinatura via Safe{Wallet}** — ferramenta open source para Ethereum
+- **Multiassinatura via SafeWallet** — ferramenta open source para Ethereum
 - Transferências de alto valor exigiam **aprovação múltipla**
 - Analogia: um "autenticador" para contratos inteligentes — vários fatores, várias pessoas
 
 ## O ataque — mirou a cadeia, não a vítima
 
 ```text
-1. Engenharia social sobre o time da Safe{Wallet} (via GitHub)
+1. Engenharia social sobre o time da SafeWallet (via GitHub)
 2. Infiltração como colaborador open source
 3. Comprometimento da workstation de um dev legítimo
 4. Alteração maliciosa do código — sem afetar todos
@@ -56,7 +56,7 @@ O golpe não foi contra o usuário final — foi contra **o desenvolvedor**. O l
 ## As fragilidades exploradas
 
 - Engenharia social contra o **dev**, não o cliente
-- Possível vazamento interno sobre o uso da Safe{Wallet}
+- Possível vazamento interno sobre o uso da SafeWallet
 - Falta de verificação rígida na colaboração open source
 - **Open source mal gerenciado = vetor de ataque**
 
@@ -83,5 +83,5 @@ Fraudes sofisticadas nascem de **pequenas brechas de confiança**: falha de dese
 ## Referências oficiais
 
 - [FBI — North Korea Responsible for $1.5B Bybit Hack](https://www.ic3.gov/) — atribuição pública
-- [Safe{Wallet} — Post-mortem](https://safe.global/)
+- [SafeWallet — Post-mortem](https://safe.global/)
 - [MITRE ATT&CK — Lazarus Group](https://attack.mitre.org/groups/G0032/)
