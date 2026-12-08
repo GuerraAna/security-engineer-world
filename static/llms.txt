@@ -107,6 +107,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Passo a Passo do Golpe](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/passo-a-passo-do-golpe): A anatomia em 4 etapas (preparação → contato → exploração → ação) — dados vazados como matéria-prima, contas laranja, funil de conversão e +70% via engenharia social.
 - [Roubo de Celular e WhatsApp](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/roubo-de-celular-e-whatsapp): Fraude sem convencimento — aparelho roubado como chave, o limite da habitualidade, sequestro de conta por código SMS, falso perfil com foto pública e falsa venda online.
 - [Golpe da Maquininha e do Motoboy](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/golpe-da-maquininha-e-do-motoboy): Golpes físicos e híbridos — maquininha que mostra um valor e cobra outro (autenticação forte vira prova contra a vítima), falso advogado, falso motoboy, delivery falso e golpe do aniversário.
+- [Ataque na Bybit](https://guerraana.github.io/security-engineer-world/docs/foundation/prevencao-a-fraudes/ataque-na-bybit): O maior roubo de cripto (fev/2025, ~US$1,5 bi em ETH, Lazarus) — engenharia social contra desenvolvedores, supply chain comprometida via GitHub e por que multiassinatura não bastou.
 
 ### Revisão e Simulado (04 + 05 + 06)
 
