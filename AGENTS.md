@@ -46,6 +46,9 @@ npm audit fix      # só non-breaking — NUNCA `npm audit fix --force`:
   auditável por linha: `<!-- denylist:allow <categoria-ou-termo> -->` —
   usar só para menções legitimamente públicas (ex.: programa público de
   bug bounty de uma empresa)
+- Pre-commit hook (`.githooks/`, ativado por `npm install` via `prepare`)
+  roda o mesmo check + gitleaks staged localmente; wordlist local vai em
+  `scripts/.prohibited-terms` (gitignored, um termo por linha)
 
 ## Design (src/css/custom.css + src/pages/)
 
