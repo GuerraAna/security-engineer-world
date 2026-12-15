@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Pre-commit: mesmas verificações do CI (shift left local).
+# Ativado via `npm install` (script prepare → git config core.hooksPath .githooks).
+
+set -u
+
+echo "▸ pre-commit: verificação de conteúdo proibido..."
+if ! bash scripts/check-content.sh; then
+  echo "✗ commit bloqueado: conteúdo proibido detectado (ver arquivo:linha acima)"
+  exit 1
+fi
+
+if command -v gitleaks >/dev/null 2>&1; then
+  echo "▸ pre-commit: gitleaks (staged)..."
+  if ! gitleaks git --staged --redact . >/dev/null 2>&1; then
+    echo "✗ commit bloqueado: possível segredo no diff staged (gitleaks)"
+    exit 1
+  fi
+else
+  echo "  (gitleaks não instalado — pulando scan local; CI ainda verifica."
+  echo "   Instale com: brew install gitleaks)"
+fi
+
+echo "✓ pre-commit ok"
+exit 0

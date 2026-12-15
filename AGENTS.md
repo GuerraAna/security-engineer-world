@@ -40,6 +40,15 @@ npm audit fix      # só non-breaking — NUNCA `npm audit fix --force`:
 - `static/llms.txt` = índice estruturado pra IAs — atualizar ao criar/mover página
 - Abas `<Tabs>`/`<TabItem>` para código comparativo (ex: Linux vs Windows,
   ataque vs defesa)
+- `scripts/check-content.sh` bloqueia conteúdo proibido no CI (e-mails reais,
+  CPF, formatos de segredo, IPs públicos, hosts internos + wordlist via
+  `PROHIBITED_TERMS` — variable do Actions, NÃO commitada). Exceção
+  auditável por linha: `<!-- denylist:allow <categoria-ou-termo> -->` —
+  usar só para menções legitimamente públicas (ex.: programa público de
+  bug bounty de uma empresa)
+- Pre-commit hook (`.githooks/`, ativado por `npm install` via `prepare`)
+  roda o mesmo check + gitleaks staged localmente; wordlist local vai em
+  `scripts/.prohibited-terms` (gitignored, um termo por linha)
 
 ## Design (src/css/custom.css + src/pages/)
 

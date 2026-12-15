@@ -1,0 +1,5 @@
+# Falsos positivos — conteúdo educacional fictício dos exercícios Juice Shop:
+# missao-01 L94: JWT truncado de exemplo ("eyJ0eXAiOiJKV1QiLC...")
+# missao-01 L123: MD5 de "123456" (hash de exemplo canônico, não credencial real)
+70cb7cd71780371bca19ff3534e679919dd77deb:docs/laboratorio/exercicios/missao-01-intercept-e-sqli.md:generic-api-key:94
+70cb7cd71780371bca19ff3534e679919dd77deb:docs/laboratorio/exercicios/missao-01-intercept-e-sqli.md:generic-api-key:123
