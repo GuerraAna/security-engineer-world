@@ -4,7 +4,9 @@
 # Duas fontes de detecção:
 #   1. Padrões genéricos (regex) — seguros para commitar, embutidos aqui.
 #   2. Wordlist sensível — NÃO commitada; lida de $PROHIBITED_TERMS
-#      (lista separada por vírgula, configurada como Actions variable).
+#      (lista separada por vírgula, configurada como Actions variable) ou,
+#      localmente, de scripts/.prohibited-terms (gitignored, um termo por
+#      linha ou separados por vírgula).
 #
 # Exceção auditável: uma linha contendo `denylist:allow <termo>` libera a
 # ocorrência daquele termo naquela linha — ex.:
@@ -70,7 +72,11 @@ scan_pattern "IP" \
 scan_pattern "INTERNAL-HOST" \
   '[A-Za-z0-9.-]+\.(internal|corp|intranet|lan)\b'
 
-# ---------- wordlist sensível (via $PROHIBITED_TERMS) --------------------------
+# ---------- wordlist sensível (env ou arquivo local gitignored) ---------------
+
+if [ -z "${PROHIBITED_TERMS:-}" ] && [ -f scripts/.prohibited-terms ]; then
+  PROHIBITED_TERMS="$(tr '\n' ',' < scripts/.prohibited-terms)"
+fi
 
 if [ -n "${PROHIBITED_TERMS:-}" ]; then
   no_wordlist=0
