@@ -74,7 +74,7 @@ Quando um aceitar → resolvido. Validação de URL por string sempre perde para
 
 **O que é:** logar na conta Gmail do Bjoern — sem trocar senha, sem SQLi, sem hackear Google.
 
-**Como resolver:** Bjoern cadastrou a conta do Juice Shop **com o e-mail do Gmail dele** — e usa login social/SSO ou a conta existe com senha padrão. O caminho oficial: a conta dele existe como `bjoern@gmail.com` no sistema — SQLi mirando esse e-mail (`bjoern@gmail.com'--`) ou o e-mail interno dele. Lição: contas pessoais no ambiente corporativo são superfície.
+**Como resolver:** Bjoern cadastrou a conta do Juice Shop **com o e-mail do Gmail dele** — e usa login social/SSO ou a conta existe com senha padrão. O caminho oficial: a conta dele existe como `bjoern@gmail.com` no sistema — SQLi mirando esse e-mail (`bjoern@gmail.com'--`) ou o e-mail interno dele. Lição: contas pessoais no ambiente corporativo são superfície. <!-- denylist:allow email — e-mail fictício do Juice Shop -->
 
 ## GDPR Data Theft
 

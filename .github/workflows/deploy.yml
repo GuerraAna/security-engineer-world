@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+    branches: [main, develop]
   workflow_dispatch:
 
 # Permissões mínimas por padrão — o job `deploy` declara as suas
@@ -44,9 +44,12 @@ jobs:
         with:
           path: build
 
+  security-checks:
+    uses: ./.github/workflows/security.yml
+
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
+    needs: [build, security-checks]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
