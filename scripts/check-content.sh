@@ -63,10 +63,11 @@ scan_pattern "SECRET-FORMAT" \
   'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,}|gho_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|xox[bapors]-[A-Za-z0-9-]{10,}|sk_(live|test)_[A-Za-z0-9]{10,}|sk-(proj|ant)-[A-Za-z0-9_-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----' \
   'EXAMPLE|FAKE|\*\*\*|denylist:allow'
 
-# IP público real (exclui ranges de documentação RFC 5737, privadas, reservadas e data-URIs de SVG)
+# IP público real (exclui ranges de documentação RFC 5737, privadas, reservadas,
+# data-URIs e arquivos .svg — path data de coordenadas falso-positiva como N.N.N.N)
 scan_pattern "IP" \
   '\b[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b' \
-  '\b(192\.0\.2\.|198\.51\.100\.|203\.0\.113\.|10\.|172\.(1[6-9]|2[0-9]|3[01])\.|192\.168\.|127\.|169\.254\.|0\.0\.0\.0|255\.)|data:image'
+  '\b(192\.0\.2\.|198\.51\.100\.|203\.0\.113\.|10\.|172\.(1[6-9]|2[0-9]|3[01])\.|192\.168\.|127\.|169\.254\.|0\.0\.0\.0|255\.)|data:image|\.svg:'
 
 # hosts internos por TLD corporativo
 scan_pattern "INTERNAL-HOST" \
