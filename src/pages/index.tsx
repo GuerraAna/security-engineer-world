@@ -10,6 +10,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import ToolsGrid from '@site/src/components/ToolsGrid';
 
 import styles from './index.module.css';
 
@@ -195,6 +196,7 @@ export default function Home(): ReactNode {
             </div>
           </div>
         </section>
+        <ToolsGrid />
       </main>
     </Layout>
   );
