@@ -29,6 +29,7 @@ allowed-tools:
   - glob
   - exec
   - edit
+  - write
   - web_search
   - webfetch
 ---
@@ -45,7 +46,7 @@ severidade, formato de relatório e conduta)
 | `name` | Identificador do perfil (default: nome do arquivo/pasta) | `security-engineer` — não pode colidir com os built-ins `subagent_explore`/`subagent_general` |
 | `description` | Exibida ao agente principal quando ele escolhe um perfil | Descreve o que faz **e** o limite ("defensive scope only") |
 | `model` | Pina o modelo do subagente | `opus` — análise de segurança se beneficia de raciocínio profundo; trocar por `sonnet`/`swe` para baratear |
-| `allowed-tools` | **Restringe** o conjunto de ferramentas do subagente | Sem `write`, sem `notebook_edit`, sem `run_subagent` — leitura, busca, execução, edição e web |
+| `allowed-tools` | **Restringe** o conjunto de ferramentas do subagente | `write` liberado **só para o arquivo de relatório** (restrição via prompt); sem `notebook_edit`, sem `run_subagent` — leitura, busca, execução, edição e web |
 | `max-nesting` | Permite ao subagente spawnar subagentes filhos | Omitido (default: sem nesting) — controle de custo |
 
 :::warning `allowed-tools` muda de sentido conforme o contexto
