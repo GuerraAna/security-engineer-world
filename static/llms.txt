@@ -10,6 +10,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 
 ## Foundation
 
+- [Introdução ao Foundation](https://guerraana.github.io/security-engineer-world/docs/foundation/introducao): Visão geral da etapa Foundation — resumo dos 14 blocos, revisões, simulados, aprendizados, ferramentas citadas e referências oficiais.
 - [O papel do Security Engineer](https://guerraana.github.io/security-engineer-world/docs/foundation/o-papel-do-security-engineer): Objetivo, responsabilidades e a jornada de desenvolvimento seguro em 7 momentos.
 
 ### 01 — Fundamentos de Segurança
