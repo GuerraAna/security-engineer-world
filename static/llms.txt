@@ -140,6 +140,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ## Trained
 
 - [Trained (LVL 02)](https://guerraana.github.io/security-engineer-world/docs/trained): Segunda etapa da trilha de Security Engineering — documentação em construção.
+- [Introdução ao Trained — Segurança na Prática](https://guerraana.github.io/security-engineer-world/docs/trained/introducao): Visão geral da etapa Trained — evolução da Foundation para cenários reais (APIs, mobile, bancos de dados, autenticação moderna, low-code e criptografia aplicada) e referências de estudo.
 
 ## Laboratório
 

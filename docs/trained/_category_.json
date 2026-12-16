@@ -2,7 +2,9 @@
   "label": "🚧\u2009 Trained",
   "position": 3,
   "link": {
-    "type": "doc",
-    "id": "trained/index"
+    "type": "generated-index",
+    "title": "Trained (LVL 02) — Em construção",
+    "description": "Segunda etapa da trilha de Security Engineering — segurança na prática em cenários reais: APIs, mobile, bancos de dados, autenticação moderna, plataformas low-code e criptografia aplicada. Documentação em construção.",
+    "slug": "/trained"
   }
 }
