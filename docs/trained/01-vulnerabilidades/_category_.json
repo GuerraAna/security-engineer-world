@@ -1,0 +1,10 @@
+{
+  "label": "🔓\u2009 01 · Vulnerabilidades",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "title": "01 — Vulnerabilidades",
+    "description": "Primeiro bloco do Trained: aprofundamento prático em vulnerabilidades — relação N:N entre CWE e CVE, casos reais, mapeamento em ferramentas de AppSec e prevenção.",
+    "slug": "/trained/vulnerabilidades"
+  }
+}

@@ -142,6 +142,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Trained (LVL 02)](https://guerraana.github.io/security-engineer-world/docs/trained): Segunda etapa da trilha de Security Engineering — documentação em construção.
 - [Introdução ao Trained — Segurança na Prática](https://guerraana.github.io/security-engineer-world/docs/trained/introducao): Visão geral da etapa Trained — evolução da Foundation para cenários reais (APIs, mobile, bancos de dados, autenticação moderna, low-code e criptografia aplicada) e referências de estudo.
 
+### 01 — Vulnerabilidades
+
+- [CWE vs CVE: Entendendo as Diferenças e Relações](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/cwe-vs-cve): Aprofundamento na analogia médica, anatomia de CWE/CVE, relação N:N com caso real Log4Shell (CVE-2021-44228) e aplicação prática em SAST, SCA e DAST.
+
 ## Laboratório
 
 - [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
