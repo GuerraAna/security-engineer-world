@@ -8,14 +8,14 @@ description: Ponto de partida da trilha de Security Engineering
 
 # Security Engineer World
 
-Documentação pessoal de estudos da **trilha de Security Engineering**, organizada pelas etapas: **Foundation → Trainee → Expert → Master**.
+Documentação pessoal de estudos da **trilha de Security Engineering**, organizada pelas etapas: **Foundation → Trained → Expert → Master**.
 
 ## A trilha
 
 | Nível | Etapa | Status |
 |---|---|---|
-| LVL 01 | Foundation | 🟢 Em andamento |
-| LVL 02 | Trainee | 🔒 Bloqueado |
+| LVL 01 | [Foundation](/docs/foundation) | ✅ Concluída |
+| LVL 02 | [Trained](/docs/trained) | 🚧 Em construção |
 | LVL 03 | Expert | 🔒 Bloqueado |
 | LVL 04 | Master | 🔒 Bloqueado |
 

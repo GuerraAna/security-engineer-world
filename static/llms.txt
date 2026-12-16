@@ -1,6 +1,6 @@
 # Security Engineer World
 
-> Documentação pessoal de estudos de Security Engineering, organizada pelas etapas (Foundation → Trainee → Expert → Master), complementada pelas documentações oficiais de cada tema. Conteúdo defensivo e educacional.
+> Documentação pessoal de estudos de Security Engineering, organizada pelas etapas (Foundation → Trained → Expert → Master), complementada pelas documentações oficiais de cada tema. Conteúdo defensivo e educacional.
 
 Site: https://guerraana.github.io/security-engineer-world/
 
@@ -135,6 +135,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Resumo Geral](https://guerraana.github.io/security-engineer-world/docs/foundation/conclusao/resumo-geral): Consolidação dos 14 blocos da trilha Foundation — fundamentos, shift left, risco, políticas, produtos, pentest, autenticação, documentação, logs, validação, criptografia, testes automatizados, threat modeling e fraudes.
 - [Simulado Final — 100 Questões](https://guerraana.github.io/security-engineer-world/docs/foundation/conclusao/quiz-100-questoes): Simulado abrangente da trilha com conteúdo externo (OWASP, MITRE ATT&CK, LGPD, kill chain) e gabarito comentado.
 - [Referências e Projetos](https://guerraana.github.io/security-engineer-world/docs/foundation/conclusao/referencias-e-projetos): Trilha hands-on pós-Foundation — Juice Shop, WebGoat, PortSwigger Academy, TryHackMe, labs de cloud/blue team, frameworks e certificações de entrada.
+
+## Trained
+
+- [Trained (LVL 02)](https://guerraana.github.io/security-engineer-world/docs/trained): Segunda etapa da trilha de Security Engineering — documentação em construção.
 
 ## Laboratório
 

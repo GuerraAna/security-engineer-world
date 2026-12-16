@@ -3,7 +3,7 @@
 # 🛡️ Security Engineer World
 
 **Documentação pessoal de estudos da trilha de Security Engineering**
-Foundation → Trainee → Expert → Master
+Foundation → Trained → Expert → Master
 
 [![Site](https://img.shields.io/badge/site-guerraana.github.io-7C3AED?style=for-the-badge)](https://guerraana.github.io/security-engineer-world/)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/GuerraAna/security-engineer-world/deploy.yml?branch=main&style=for-the-badge&label=deploy)](https://github.com/GuerraAna/security-engineer-world/actions/workflows/deploy.yml)
@@ -51,7 +51,7 @@ A trilha é organizada como uma jornada de jogo: cada etapa é um **nível (LVL)
 | Etapa | Status | Foco |
 |---|---|---|
 | **LVL 01 · Foundation** | ✅ Concluída | Fundamentos de segurança, Shift Left, risco, produtos, pentest, autenticação, logs, criptografia, threat modeling |
-| **LVL 02 · Trainee** | 🔒 Bloqueado | Desbloqueia ao iniciar a etapa |
+| **LVL 02 · Trained** | 🚧 Em construção | Etapa iniciada — documentação em construção |
 | **LVL 03 · Expert** | 🔒 Bloqueado | Desbloqueia ao iniciar a etapa |
 | **LVL 04 · Master** | 🔒 Bloqueado | Desbloqueia ao iniciar a etapa |
 
@@ -177,7 +177,7 @@ feat/* ──► PR → develop ──► PR → main ──► deploy automáti
 - [x] LVL 01 · Foundation — 14 blocos + revisões + conclusão
 - [x] Pipeline de segurança no CI (gitleaks + denylist)
 - [x] Arsenal de ferramentas na home
-- [ ] LVL 02 · Trainee
+- [ ] LVL 02 · Trained (em construção)
 - [ ] LVL 03 · Expert
 - [ ] LVL 04 · Master
 - [ ] Hardening contínuo do agente de IA (novas armadilhas, hooks de enforcement)
