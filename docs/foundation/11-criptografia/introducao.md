@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Introdução à Criptografia
-sidebar_label: 🔐 Introdução
+sidebar_label: 🔒  Introdução
 description: Criptografia para desenvolvedores — não inventar algoritmos, aplicar soluções homologadas. Dados sensíveis (LGPD), trânsito × descanso e reversível × hash
 ---
 

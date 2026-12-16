@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: "DAST e IAST — Testes de Segurança em Aplicações"
-sidebar_label: "🕷️  DAST e IAST"
+sidebar_label: "🕸️  DAST e IAST"
 description: Testes dinâmicos e interativos — DAST caixa preta via requisições HTTP, IAST caixa cinza via agente no servidor, ferramentas e recomendações práticas
 ---
 

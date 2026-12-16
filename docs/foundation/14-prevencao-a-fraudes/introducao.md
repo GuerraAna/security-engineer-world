@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Introdução à Prevenção a Fraudes
-sidebar_label: 🎣 Introdução
+sidebar_label: 🚨  Introdução
 description: Prevenção a fraudes como camada final da segurança — abordagem holística, panorama do crime digital no Brasil e por que apps seguros ainda podem ser mal utilizados
 ---
 

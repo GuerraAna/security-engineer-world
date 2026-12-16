@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Teste 01 — Auditoria Neste Projeto"
-sidebar_label: "🧪  Teste 01 · Auditoria"
+sidebar_label: "🔦  Teste 01 · Auditoria"
 description: Primeiro teste real do agente security-engineer — auditoria completa rodada neste próprio site (Docusaurus + GitHub Pages), com o relatório de achados, o que funcionou e as lições aprendidas
 ---
 

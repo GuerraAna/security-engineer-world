@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: "Missão 06 — Register Admin: você se promove"
-sidebar_label: "🎯  Missão 06 · Register Admin"
+sidebar_label: "🚩  Missão 06 · Register Admin"
 description: "Sexto exercício do lab — mass assignment no POST /api/Users: adicionar role:admin ao body do registro e nascer administrador (CWE-915, OWASP A01/API3 BOPLA) — a falha de escrita que nenhum formulário mostra"
 ---
 

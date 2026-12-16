@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Política de Desenvolvimento Seguro"
-sidebar_label: "🔐 Desenvolvimento Seguro"
+sidebar_label: "💻  Desenvolvimento Seguro"
 description: Política de desenvolvimento seguro — diretrizes agnósticas de stack, segurança de senhas, etapas obrigatórias no SDLC e subdocumentos técnicos por tecnologia
 ---
 

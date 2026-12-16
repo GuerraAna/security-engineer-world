@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "O Agente Security Engineer"
-sidebar_label: "🤖  O Agente"
+sidebar_label: "🦾  O Agente"
 description: Subagente customizado de AppSec no Devin CLI — objetivo, responsabilidades mapeadas ao papel real de um Security Engineer, limites defensivos, arquitetura (perfil + skills) e como invocar
 ---
 

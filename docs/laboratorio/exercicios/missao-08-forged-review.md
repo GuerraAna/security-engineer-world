@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: "Missão 08 — Forged Review: assinando como outro"
-sidebar_label: "🎯  Missão 08 · Forged Review"
+sidebar_label: "🚩  Missão 08 · Forged Review"
 description: "Oitavo exercício do lab — trocar o campo author no PUT /rest/products/reviews para publicar um review assinado por admin@juice-sh.op (BOPLA/API3, autor deve vir do token, não do body)"
 ---
 

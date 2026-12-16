@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Gestão de Riscos com DefectDojo e SD Elements"
-sidebar_label: "🥋  DefectDojo e SD Elements"
+sidebar_label: "🗂️  DefectDojo e SD Elements"
 description: Ferramentas de gestão de riscos — DefectDojo (open source, DevSecOps/SPM) centraliza achados com SLA; SD Elements (corporativa) estrutura threat modeling e compliance
 ---
 

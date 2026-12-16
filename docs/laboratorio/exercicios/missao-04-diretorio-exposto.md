@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Missão 04 — Confidential Document: o diretório esquecido"
-sidebar_label: "🎯  Missão 04 · Diretório Exposto"
+sidebar_label: "🚩  Missão 04 · Diretório Exposto"
 description: Quarto exercício do lab — encontrar a pasta /ftp/ sem link no site, explorar o directory listing e baixar documentos confidenciais (forced browsing, CWE-548, OWASP A05 Security Misconfiguration) — o primeiro exercício de recon da trilha prática
 ---
 

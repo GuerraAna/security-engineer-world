@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "Missão 05 — Poison Null Byte: enganando o filtro"
-sidebar_label: "🎯  Missão 05 · Null Byte"
+sidebar_label: "🚩  Missão 05 · Null Byte"
 description: Quinto exercício do lab — bypassar o filtro de extensão da pasta /ftp/ injetando %2500 (null byte) na URL e baixar arquivos bloqueados (CWE-626, validação por string × sistema de arquivos) — dois desafios com uma técnica
 ---
 

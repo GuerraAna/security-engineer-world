@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Threat Modeling — Shostack's 4 Questions"
-sidebar_label: 🧩 4 Perguntas de Shostack
+sidebar_label: ❓  4 Perguntas de Shostack
 description: O Four Question Framework de Adam Shostack — modelagem de ameaças simples e ágil em 4 perguntas, aplicável a cada sprint
 ---
 

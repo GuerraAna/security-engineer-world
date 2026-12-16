@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: "Missão 09 — Login Bender: SQLi direcionado"
-sidebar_label: "🎯  Missão 09 · Login Bender"
+sidebar_label: "🚩  Missão 09 · Login Bender"
 description: "Nono exercício do lab — SQLi com comentário: bender@juice-sh.op'-- comenta a checagem de senha e loga como usuário escolhido — CWE-89, anatomia da sessão (sessionStorage × cookie) e SQLi via formulário"
 ---
 

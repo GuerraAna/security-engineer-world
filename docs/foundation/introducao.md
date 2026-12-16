@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Introdução ao Foundation
-sidebar_label: 👋  Introdução
+sidebar_label: 🗺️  Introdução
 description: Visão geral da etapa Foundation — resumo de tudo o que foi documentado, o que você vai aprender, ferramentas citadas e referências oficiais usadas na trilha
 ---
 

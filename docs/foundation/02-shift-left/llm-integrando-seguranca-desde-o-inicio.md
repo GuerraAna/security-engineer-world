@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Integrando Segurança desde o Início"
-sidebar_label: "🔐  Integrando Segurança desde o Início"
+sidebar_label: "🌱  Integrando Segurança desde o Início"
 description: Shift Left — segurança desde o início do ciclo de desenvolvimento, requisitos com DNA de segurança e modelagem de ameaças
 ---
 

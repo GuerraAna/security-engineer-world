@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Teste 02 — Validando o Próprio Agente"
-sidebar_label: "🧪  Teste 02 · Validação"
+sidebar_label: "✅  Teste 02 · Validação"
 description: Segundo teste do agente security-engineer — hardening do system prompt (5 camadas de defesa), um projeto-armadilha com prompt injections e segredos falsos, e a avaliação de se o agente é confiável para rodar em código não-confiável
 ---
 
