@@ -53,7 +53,7 @@ Para aprofundar os temas do Trained além das anotações de estudo, vale combin
 | **Threat Modeling: Designing for Security** | Adam Shostack | Aprofundamento prático para conduzir modelagem de ameaças com times de produto e arquitetura |
 | **[OWASP API Security Top 10](https://owasp.org/API-Security/)** | OWASP | Catálogo dos riscos mais críticos em APIs modernas (BOLA, autenticação quebrada, SSRF, consumo inseguro) |
 | **[OWASP MASVS & MASTG](https://mas.owasp.org/)** | OWASP | Padrão de verificação e guia de testes para segurança em aplicativos mobile (Android e iOS) |
-| **[OWASP Low-Code/No-Code Top 10](https://owasp.org/www-project-top-10-low-code-no-code-security-risks/)** | OWASP | Mapeamento dos principais riscos de segurança em plataformas low-code e automações corporativas |
+| **[OWASP Low-Code/No-Code Top 10](https://owasp.org/projects/citizen-development-top-10)** | OWASP | Mapeamento dos principais riscos de segurança em plataformas low-code e automações corporativas |
 | **[OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)** | OWASP | Checklist técnico verificável para requisitos de segurança de aplicações em diferentes níveis de maturidade |
 
 ## O que anotar depois
@@ -65,6 +65,6 @@ Para aprofundar os temas do Trained além das anotações de estudo, vale combin
 ## Referências oficiais
 
 - [OWASP API Security Project](https://owasp.org/API-Security/) · [OWASP Mobile Application Security (MASVS/MASTG)](https://mas.owasp.org/)
-- [OWASP Low-Code/No-Code Top 10](https://owasp.org/www-project-top-10-low-code-no-code-security-risks/) · [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
+- [OWASP Low-Code/No-Code Top 10](https://owasp.org/projects/citizen-development-top-10) · [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
 - [OAuth 2.0 — RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749) · [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html)
 - [NIST SP 800-63B (Digital Identity Guidelines)](https://pages.nist.gov/800-63-3/sp800-63b.html) · [NIST SSDF (SP 800-218)](https://csrc.nist.gov/Projects/ssdf)
