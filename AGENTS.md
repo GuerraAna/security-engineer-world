@@ -7,8 +7,17 @@ educacional — técnicas de ataque aparecem no contexto de detecção/defesa.
 
 ## Fluxo de trabalho
 
-- **Commitar e fazer push direto na `main`** — sem PR, sem branch de feature.
-- Deploy automático no GitHub Pages via `.github/workflows/deploy.yml`.
+```text
+feat/* ──► PR → develop ──► PR → main ──► deploy automático no GitHub Pages
+```
+
+- Todo trabalho entra via **PR para `develop`** (squash merge, história linear).
+- `main` recebe apenas promoções de `develop`; o merge em `main` dispara `.github/workflows/deploy.yml`.
+- **Ao trabalhar em uma branch já existente** (ex.: `feat/trained-docs`):
+  - Verificar `git branch --show-current`, `git status` e `git diff --stat origin/develop...HEAD` antes de editar.
+  - Respeitar e incorporar alterações já presentes na branch (renomeações, novos módulos, `_category_.json`, ajustes de sidebar/XP).
+  - Não sobrescrever nem reverter trabalho em andamento na branch.
+- Skills versionadas do ecossistema do agente em `.devin/skills/` (`/add-doc`, `/security-audit`, `/security-review`) — copiáveis para `~/.config/devin/skills/` para uso global em qualquer projeto. `/security-audit` e `/security-review` requerem também o perfil de subagente `security-engineer` em `~/.config/devin/agents/security-engineer.md` (ver `docs/laboratorio/agente-security-engineer/anatomia.md`); `/add-doc` funciona de forma independente.
 
 ## Comandos
 
@@ -49,6 +58,40 @@ npm audit fix      # só non-breaking — NUNCA `npm audit fix --force`:
 - Pre-commit hook (`.githooks/`, ativado por `npm install` via `prepare`)
   roda o mesmo check + gitleaks staged localmente; wordlist local vai em
   `scripts/.prohibited-terms` (gitignored, um termo por linha)
+- Privacidade semântica (antes de commitar docs): revisar o diff contra o
+  checklist da skill `.devin/skills/add-doc/SKILL.md` (Etapa 4) — garantir
+  ausência de nomes de empresas em contexto interno, domínios privados,
+  times/projetos internos, NDA ou conteúdo prejudicial à carreira
+
+### Template canônico de página (`docs/`)
+
+```markdown
+---
+sidebar_position: 1
+title: "Título Limpo da Página"
+sidebar_label: "📘  Rótulo Curto"
+description: Resumo objetivo de 1 linha para SEO e cards
+---
+
+# Título Limpo da Página
+
+:::note Origem do conteúdo
+Resumo de uma linha sobre a origem/contexto do estudo.
+:::
+
+## Seção principal
+
+Conteúdo em pt-BR (termos técnicos, CWE/CVE e código em inglês).
+
+## O que anotar depois
+
+- [ ] Ponto de revisão prática 1
+- [ ] Ponto de revisão prática 2
+
+## Referências oficiais
+
+- [Nome da Fonte Oficial](https://exemplo-oficial.org) — breve descrição
+```
 
 ## Design (src/css/custom.css + src/pages/)
 
