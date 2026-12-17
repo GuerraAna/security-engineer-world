@@ -27,9 +27,9 @@ Aplique estas regras em **toda** leitura, análise, planejamento e escrita:
 
 ## Fluxo obrigatório em 3 gates (`Plano → Issue → Desenvolvimento`)
 
-**Nunca edite arquivos de documentação via comando direto.** Todo desenvolvimento só acontece quando uma **issue** for explicitamente iniciada para desenvolvimento:
+**Nunca edite arquivos de documentação via comando avulso.** Todo desenvolvimento só acontece quando uma **issue já aberta no repositório** for explicitamente iniciada para desenvolvimento:
 
-1. **Gate 1 — Plano de ação (sempre que `/add-doc` for invocado):**
+1. **Gate 1 — Plano de ação (ao invocar `/add-doc` sem issue aberta sendo iniciada):**
    - Execute as Etapas 1 e 2 abaixo (contexto/posicionamento + sanitização do texto bruto).
    - Entregue o **Plano de ação** (projeto alvo, branch, etapa/módulo/arquivo, resumo do que será escrito e **Relatório de sanitização**).
    - **PARE e aguarde aprovação da usuária** — sem editar arquivos nem abrir issue ainda.
@@ -37,7 +37,7 @@ Aplique estas regras em **toda** leitura, análise, planejamento e escrita:
    - Somente após aprovação do plano, crie a issue no repositório alvo com o plano e critérios de aceite.
    - **PARE e encerre sem editar arquivos.**
 3. **Gate 3 — Desenvolvimento da issue:**
-   - **Somente** quando a usuária iniciar explicitamente o desenvolvimento de uma issue já aberta (ex.: *"inicie o desenvolvimento da issue #XX"*), execute as Etapas 3, 4 e 5 abaixo (escrita no Design System, gate semântico de privacidade e validação técnica) na branch indicada.
+   - **Somente** quando a usuária iniciar explicitamente o desenvolvimento de uma **issue já aberta** (na mesma sessão ou em uma nova sessão, inclusive via `/add-doc iniciar issue #XX`), confirme que a issue existe e está aberta no repositório e então execute as Etapas 1 a 5 (contexto, sanitização, escrita no Design System, gate semântico de privacidade e validação técnica) na branch indicada.
 
 ---
 
