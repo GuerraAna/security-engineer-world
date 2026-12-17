@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Simulado Final — 100 Questões"
-sidebar_label: "📝  Quiz — 100 Questões"
+sidebar_label: "🎓  Quiz — 100 Questões"
 description: "Simulado final da trilha Foundation — 100 questões inéditas cobrindo os 14 blocos e conteúdo externo essencial (OWASP, MITRE ATT&CK, LGPD, kill chain), com gabarito comentado"
 ---
 

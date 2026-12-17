@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Secret Management — Gerenciamento de Segredos"
-sidebar_label: "🔐 Secret Management"
+sidebar_label: "🏦  Secret Management"
 description: Gerenciamento de segredos sob a ótica de controle de acesso — autenticação da aplicação no cofre, políticas granulares, rotação automática e comparação com métodos manuais
 ---
 

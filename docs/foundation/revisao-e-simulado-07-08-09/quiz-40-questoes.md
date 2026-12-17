@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Quiz de Revisão — 40 Questões"
-sidebar_label: "📝  Quiz — 40 Questões"
+sidebar_label: "✍️  Quiz — 40 Questões"
 description: Simulado de 40 questões cobrindo os blocos 07–09 — Autenticação e Controle de Acesso, Documentação Eficaz de Projetos e Tratamento de Logs e Observabilidade — com gabarito comentado
 ---
 

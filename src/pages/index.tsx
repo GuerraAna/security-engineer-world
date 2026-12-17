@@ -21,6 +21,7 @@ type Segment = {
   focus: string;
   description: string;
   locked?: boolean;
+  inProgress?: boolean;
 };
 
 const segments: Segment[] = [
@@ -33,18 +34,18 @@ const segments: Segment[] = [
   },
   {
     level: 'LVL 02',
-    title: 'Trainee',
-    to: '/docs/trainee',
-    focus: '???',
-    description: 'Segunda etapa da trilha. Desbloqueia ao concluir a Foundation.',
-    locked: true,
+    title: 'Trained',
+    to: '/docs/trained',
+    focus: 'Segunda etapa · Em construção',
+    description: 'Segunda etapa da trilha de Security Engineering. Documentação em construção — conteúdos serão adicionados conforme o avanço dos estudos.',
+    inProgress: true,
   },
   {
     level: 'LVL 03',
     title: 'Expert',
     to: '/docs/expert',
     focus: '???',
-    description: 'Terceira etapa da trilha. Desbloqueia ao concluir a Trainee.',
+    description: 'Terceira etapa da trilha. Desbloqueia ao concluir a Trained.',
     locked: true,
   },
   {
@@ -59,12 +60,17 @@ const segments: Segment[] = [
 
 const RAY_COUNT = 72;
 
-function SegmentCard({level, title, to, focus, description, locked}: Segment) {
+function SegmentCard({level, title, to, focus, description, locked, inProgress}: Segment) {
   const body = (
     <>
-      <span className={clsx(styles.levelBadge, locked && styles.levelBadgeLocked)}>
-        {locked ? '🔒 ' : ''}{level}
-      </span>
+      <div className={styles.badgeRow}>
+        <span className={clsx(styles.levelBadge, locked && styles.levelBadgeLocked)}>
+          {locked ? '🔒 ' : ''}{level}
+        </span>
+        {inProgress && (
+          <span className={styles.statusBadge}>🚧 Em construção</span>
+        )}
+      </div>
       <Heading as="h3">{title}</Heading>
       <p className={styles.cardEquivalent}>{focus}</p>
       <p>{description}</p>
@@ -76,7 +82,7 @@ function SegmentCard({level, title, to, focus, description, locked}: Segment) {
     return <div className={clsx(styles.card, styles.cardLocked)}>{body}</div>;
   }
   return (
-    <Link to={to} className={styles.card}>
+    <Link to={to} className={clsx(styles.card, inProgress && styles.cardInProgress)}>
       {body}
     </Link>
   );
@@ -182,7 +188,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="Documentação pessoal da trilha de Security Engineering: Foundation, Trainee, Expert e Master">
+      description="Documentação pessoal da trilha de Security Engineering: Foundation, Trained, Expert e Master">
       <HomepageHeader />
       <main>
         <section className={styles.segments}>

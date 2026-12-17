@@ -2,7 +2,7 @@
   "name": "security-engineer-world",
   "version": "0.0.0",
   "private": true,
-  "description": "Documentação pessoal de estudos da trilha de Security Engineering — Foundation → Trainee → Expert → Master. Site Docusaurus publicado no GitHub Pages.",
+  "description": "Documentação pessoal de estudos da trilha de Security Engineering — Foundation → Trained → Expert → Master. Site Docusaurus publicado no GitHub Pages.",
   "license": "CC-BY-SA-4.0",
   "scripts": {
     "docusaurus": "docusaurus",

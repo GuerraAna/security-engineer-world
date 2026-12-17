@@ -295,6 +295,14 @@
   box-shadow: 5px 5px 0 rgba(56, 189, 248, 0.25);
 }
 
+.badgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
 .levelBadge {
   display: inline-block;
   align-self: flex-start;
@@ -302,7 +310,6 @@
   font-size: 0.52rem;
   letter-spacing: 0.06em;
   padding: 0.4rem 0.55rem;
-  margin-bottom: 0.75rem;
   border-radius: 6px;
   border: 1px solid rgba(124, 58, 237, 0.6);
   background: linear-gradient(
@@ -311,6 +318,32 @@
     rgba(56, 189, 248, 0.15)
   );
   color: var(--ifm-color-primary);
+}
+
+.statusBadge {
+  display: inline-block;
+  font-family: var(--sec-font-pixel);
+  font-size: 0.48rem;
+  letter-spacing: 0.05em;
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid rgba(217, 119, 6, 0.6);
+  background: rgba(245, 158, 11, 0.14);
+  color: #b45309;
+}
+
+:global([data-theme='dark']) .statusBadge {
+  border-color: rgba(251, 191, 36, 0.6);
+  background: rgba(251, 191, 36, 0.16);
+  color: #fcd34d;
+}
+
+.cardInProgress {
+  border-color: rgba(217, 119, 6, 0.55);
+}
+
+:global([data-theme='dark']) .cardInProgress {
+  border-color: rgba(251, 191, 36, 0.5);
 }
 
 :global([data-theme='dark']) .levelBadge {
@@ -382,13 +415,13 @@
   border-radius: 3px;
 }
 
-/* XP por nível: Foundation em andamento; os demais começam zerados.
+/* XP por nível: Foundation concluída; Trained em construção; os demais começam zerados.
    Atualizar a largura conforme a trilha avança. */
 .segments :global(.col:nth-child(1)) .xpBar::before {
-  width: 8%;
+  width: 100%;
 }
 .segments :global(.col:nth-child(2)) .xpBar::before {
-  width: 0%;
+  width: 8%;
 }
 .segments :global(.col:nth-child(3)) .xpBar::before {
   width: 0%;

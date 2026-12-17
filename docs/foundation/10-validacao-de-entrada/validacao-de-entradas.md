@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Validação de Entradas e Segurança"
-sidebar_label: "🧹 Validação de Entradas"
+sidebar_label: "🧽  Validação de Entradas"
 description: Validação de entrada como defesa primária — tipos de validação (semântica, formato, negócio), sanitização × validação, front × back e os inputs não-óbvios
 ---
 

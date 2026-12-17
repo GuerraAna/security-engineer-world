@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: "Missão 10 — Christmas Special: o produto escondido"
-sidebar_label: "🎯  Missão 10 · Christmas Special"
+sidebar_label: "🚩  Missão 10 · Christmas Special"
 description: "Décimo exercício do lab — UNION-based SQLi na busca de produtos para revelar itens com deletedAt (soft delete) e adicionar o Christmas Special à cesta via API — CWE-89, enumeração de colunas e extração por cima do filtro"
 ---
 

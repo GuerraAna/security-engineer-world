@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Fundamentos de SAST
-sidebar_label: 🔬 Fundamentos de SAST
+sidebar_label: 🔎  Fundamentos de SAST
 description: Static Application Security Testing — análise de código sem execução no Shift Left; scan full × incremental, quando full é obrigatório e falsos positivos
 ---
 

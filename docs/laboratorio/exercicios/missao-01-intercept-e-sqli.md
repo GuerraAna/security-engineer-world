@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Missão 01 — Primeiro Intercept: SQLi no Login"
-sidebar_label: "🎯  Missão 01 · Intercept e SQLi"
+sidebar_label: "🚩  Missão 01 · Intercept e SQLi"
 description: Primeiro exercício do lab — capturar o POST de login do Juice Shop no Burp (via Intercept ou HTTP history), reenviar pelo Repeater com payload de SQL Injection, entender o token JWT que volta e vesti-lo no DevTools para virar admin (CWE-89, OWASP A03)
 ---
 
