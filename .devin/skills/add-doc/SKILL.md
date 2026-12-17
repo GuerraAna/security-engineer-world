@@ -67,7 +67,7 @@ Para cada item encontrado:
 
 ## Etapa 4 — Gate semântico de privacidade (revisão obrigatória do diff)
 
-Antes de finalizar ou commitar, inspecionar `git diff` e todos os arquivos novos com este checklist (focado no que regex não detecta):
+Antes de finalizar ou commitar, inspecionar todas as alterações pendentes — `git diff HEAD` (cobrindo mudanças *staged* e *unstaged*) e arquivos novos não rastreados (`git status --short`) — com este checklist (focado no que regex não detecta):
 
 - [ ] Nenhum nome de empresa (empregador, ex-empregador, cliente, parceiro) aparece fora de contexto 100% público e oficial?
 - [ ] Nenhum domínio, subdomínio, URL, repositório, ticket ou endpoint não público foi incluído (mesmo com TLD comum como `.com`, `.com.br`, `.io`, `.net`)?
