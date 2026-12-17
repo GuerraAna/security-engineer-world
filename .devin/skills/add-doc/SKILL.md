@@ -27,29 +27,30 @@ Aplique estas regras em **toda** leitura, análise, planejamento e escrita:
 
 ## Fluxo obrigatório em 3 gates (`Plano → Issue → Desenvolvimento`)
 
-**Nunca edite arquivos de documentação diretamente no primeiro comando.** Siga os 3 gates em ordem:
+**Nunca edite arquivos de documentação via comando direto.** Todo desenvolvimento só acontece quando uma **issue** for explicitamente iniciada para desenvolvimento:
 
-1. **Gate 1 — Plano de ação (padrão ao invocar `/add-doc`):**
+1. **Gate 1 — Plano de ação (sempre que `/add-doc` for invocado):**
    - Execute as Etapas 1 e 2 abaixo (contexto/posicionamento + sanitização do texto bruto).
    - Entregue o **Plano de ação** (projeto alvo, branch, etapa/módulo/arquivo, resumo do que será escrito e **Relatório de sanitização**).
    - **PARE e aguarde aprovação da usuária** — sem editar arquivos nem abrir issue ainda.
 2. **Gate 2 — Issue:**
    - Somente após aprovação do plano, crie a issue no repositório alvo com o plano e critérios de aceite.
-   - **PARE e aguarde** o pedido explícito para iniciar o desenvolvimento da issue.
-3. **Gate 3 — Desenvolvimento:**
-   - Somente quando a usuária solicitar iniciar a issue, execute as Etapas 3, 4 e 5 abaixo (escrita no Design System, gate semântico de privacidade e validação técnica) na branch indicada.
-
-> **Exceção:** se a usuária já tiver uma issue aberta e pedir explicitamente para executar aquela issue com `/add-doc`, valide o escopo da issue e avance para o Gate 3 (mantendo intactas as Etapas 1 a 5).
+   - **PARE e encerre sem editar arquivos.**
+3. **Gate 3 — Desenvolvimento da issue:**
+   - **Somente** quando a usuária iniciar explicitamente o desenvolvimento de uma issue já aberta (ex.: *"inicie o desenvolvimento da issue #XX"*), execute as Etapas 3, 4 e 5 abaixo (escrita no Design System, gate semântico de privacidade e validação técnica) na branch indicada.
 
 ---
 
-## Gatilho a partir de análises de segurança (`/security-audit` e `/security-review`)
+## Gatilho de Troubleshooting / Aprendizado (uso do agente em outros projetos)
 
-Quando uma análise de segurança em qualquer projeto identificar achados relevantes para documentação — como **troubleshooting**, **armadilhas de ferramentas**, **cenários importantes de aprendizado** ou **novos padrões defensivos**:
+Quando o agente de segurança (`/security-audit` ou `/security-review`) for usado em **outros projetos** e identificar um achado valioso para documentação — como **troubleshooting**, **armadilhas de ferramentas**, **cenários importantes de aprendizado** ou **novos padrões defensivos**:
 
-1. Nunca documente nem altere arquivos automaticamente durante a auditoria.
-2. Proponha um plano de `/add-doc` indicando o **projeto de destino** (o próprio repo ou um repo de estudos como `security-engineer-world`).
-3. Remova **todo** dado específico do projeto auditado (nomes, domínios, endpoints, código proprietário, métricas) antes de apresentar o plano — mantendo apenas o conceito técnico genérico e referências públicas oficiais.
+1. **Avaliação interna:** o agente avalia primeiro se o achado realmente agrega valor duradouro (sem gerar ruído para falhas triviais ou já cobertas).
+2. **Anonimização total:** remove **todo** dado específico do projeto auditado (nome do projeto/empresa, domínios, endpoints, código proprietário, métricas) — mantendo apenas o conceito técnico genérico e referências públicas oficiais.
+3. **Destino fixo via issue no `GuerraAna/security-engineer-world`:** nunca altera arquivos automaticamente; propõe o plano anonimizado e, após aprovação, solicita/cria a **issue no repositório `GuerraAna/security-engineer-world`** usando o padrão de identificação abaixo:
+   - **Prefixo no título:** `[sec-agent/troubleshooting]` (para armadilhas/correções) ou `[sec-agent/learning]` (para cenários de vulnerabilidade/aprendizado).
+   - **Metadado no corpo:** incluir `Origem: avaliação de segurança do agente (cenário/vulnerabilidade anonimizado)` e a label `documentation`.
+4. **Desenvolvimento separado:** a página só é escrita no `security-engineer-world` depois, quando a usuária iniciar explicitamente o desenvolvimento dessa issue (Gate 3).
 
 ---
 
