@@ -26,9 +26,9 @@ Execute uma revisão focada de segurança no alvo informado, operando estritamen
 
 Identificar automaticamente o tipo de alvo passado no argumento (ou usar o *working tree* quando vazio):
 
-1. **Código local sem estar commitado** (argumento vazio): inspecionar `git diff HEAD` (alterações *staged* e *unstaged*) e arquivos novos não rastreados (`git status --short`).
+1. **Código local sem estar commitado** (argumento vazio): inspecionar **separadamente** `git diff --cached` (alterações *staged* que irão no commit), `git diff` (alterações *unstaged* no *working tree*) e arquivos novos não rastreados (`git status --short`).
 2. **Commit específico** (`<commit-sha>`): inspecionar `git show <commit-sha>` e contexto dos arquivos afetados.
-3. **Branch específica** (`<branch>`): inspecionar `git diff --merge-base <base>...<branch>` e histórico da branch.
+3. **Branch específica** (`<branch>`): inspecionar `git diff <base>...<branch>` e histórico da branch.
 4. **Pull Request (local ou pública no GitHub — aberta, fechada ou mergeada):** aceitar número (`#29`) ou URL completa (`https://github.com/owner/repo/pull/N`), lendo metadados, diff e comentários de forma read-only.
 
 ---
