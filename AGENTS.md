@@ -17,7 +17,7 @@ feat/* ──► PR → develop ──► PR → main ──► deploy automáti
   - Verificar `git branch --show-current`, `git status` e `git diff --stat origin/develop...HEAD` antes de editar.
   - Respeitar e incorporar alterações já presentes na branch (renomeações, novos módulos, `_category_.json`, ajustes de sidebar/XP).
   - Não sobrescrever nem reverter trabalho em andamento na branch.
-- Para criar ou atualizar documentação com blindagem anti-injeção, sanitização, fluxo `Plano → Issue → Desenvolvimento` e gate de privacidade, usar a skill `.devin/skills/add-doc/SKILL.md` (`/add-doc`, também instalável globalmente em `~/.config/devin/skills/add-doc/SKILL.md` para uso em qualquer projeto).
+- Skills versionadas do ecossistema do agente em `.devin/skills/` (`/add-doc`, `/security-audit`, `/security-review`) — copiáveis para `~/.config/devin/skills/` para uso global em qualquer projeto.
 
 ## Comandos
 
