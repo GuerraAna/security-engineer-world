@@ -90,7 +90,7 @@ Para cada item encontrado:
 
 ## Etapa 3 — Escrita no Design System e coerência técnica (Gate 3)
 
-1. Ler **1 a 2 páginas existentes** da mesma etapa/seção na branch atual para espelhar tom didático (**pt-BR**; termos técnicos, CWE/CVE e código em inglês), profundidade e layout.
+1. Ler **1 a 2 páginas existentes** da mesma etapa/seção na branch atual para espelhar tom didático, idioma padrão do repositório alvo (no `security-engineer-world`: **pt-BR**, com termos técnicos, CWE/CVE e código em inglês), profundidade e layout.
 2. Seguir rigorosamente o **Design System** e as convenções do `AGENTS.md` do projeto alvo. No `security-engineer-world`:
    - Frontmatter YAML completo: `sidebar_position`, `title` (com aspas se contiver `:`), `sidebar_label` com emoji + thin space (`U+2009`) + espaço (ex.: `🔗  CWE vs CVE`), `description`.
    - Callout inicial de contexto (`:::note Origem do conteúdo` ou `:::info Base do Foundation` quando aprofundar conteúdo anterior).
@@ -115,7 +115,7 @@ Antes de finalizar ou commitar, inspecionar todas as alterações pendentes — 
 - [ ] Se o aprendizado veio de uma auditoria em outro projeto, não resta nenhum detalhe que identifique o projeto auditado?
 - [ ] Exemplos de e-mail, IP e domínio usam apenas ranges/domínios de documentação (`example.com`, `192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`)?
 - [ ] Qualquer `<!-- denylist:allow ... -->` usado (se houver) é estritamente justificado por fonte pública oficial?
-- [ ] Design System, links internos, índice (`static/llms.txt`) e idioma (pt-BR + termos técnicos em inglês) estão consistentes?
+- [ ] Design System, links internos, índice (`static/llms.txt`, se aplicável) e idioma padrão do repositório alvo (no `security-engineer-world`: pt-BR + termos técnicos em inglês) estão consistentes?
 
 Se qualquer item falhar, corrigir antes de seguir para a Etapa 5.
 
