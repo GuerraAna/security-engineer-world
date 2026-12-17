@@ -125,6 +125,8 @@ deploy ──────► só roda se build + security-checks passarem
 
 ## 🚀 Rodando localmente
 
+**Pré-requisito:** Node.js 18+.
+
 ```bash
 npm install        # instala dependências (+ ativa o pre-commit hook)
 npm start          # dev server em http://localhost:3000/security-engineer-world/
@@ -134,6 +136,30 @@ npm run typecheck  # checa tipos TS
 ```
 
 > ⚠️ `npm run build` **sem** `| tail` — o pipe mascara o exit code e esconde falhas do build.
+
+### Visualizando uma branch de desenvolvimento
+
+Para testar alterações de uma PR ou branch em andamento (ex.: `develop` ou `feat/<nome>`) antes do merge:
+
+```bash
+git fetch origin
+git checkout feat/<nome-da-branch>
+git pull origin feat/<nome-da-branch>
+
+npm install        # garante dependências e pre-commit hook atualizados
+npm start          # abre em http://localhost:3000/security-engineer-world/ com hot reload
+```
+
+Se quiser testar também a **busca local** ou conferir o site exatamente como vai para o GitHub Pages, rode o build de produção:
+
+```bash
+npm run build
+npm run serve
+```
+
+> 💡 No `npm start`, o plugin de busca local não indexa — a busca só fica ativa no `npm run build` + `npm run serve`.
+
+Quando terminar de revisar, volte para a branch principal com `git checkout main`.
 
 ## 📁 Estrutura do repositório
 
