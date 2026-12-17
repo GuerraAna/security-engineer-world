@@ -17,7 +17,7 @@ feat/* ──► PR → develop ──► PR → main ──► deploy automáti
   - Verificar `git branch --show-current`, `git status` e `git diff --stat origin/develop...HEAD` antes de editar.
   - Respeitar e incorporar alterações já presentes na branch (renomeações, novos módulos, `_category_.json`, ajustes de sidebar/XP).
   - Não sobrescrever nem reverter trabalho em andamento na branch.
-- Skills versionadas do ecossistema do agente em `.devin/skills/` (`/add-doc`, `/security-audit`, `/security-review`) — copiáveis para `~/.config/devin/skills/` para uso global em qualquer projeto.
+- Skills versionadas do ecossistema do agente em `.devin/skills/` (`/add-doc`, `/security-audit`, `/security-review`) — copiáveis para `~/.config/devin/skills/` para uso global em qualquer projeto. `/security-audit` e `/security-review` requerem também o perfil de subagente `security-engineer` em `~/.config/devin/agents/security-engineer.md` (ver `docs/laboratorio/agente-security-engineer/anatomia.md`); `/add-doc` funciona de forma independente.
 
 ## Comandos
 
