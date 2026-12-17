@@ -60,7 +60,7 @@ scan_pattern "CPF" \
 
 # segredos por formato conhecido (exclui placeholders/exemplos)
 scan_pattern "SECRET-FORMAT" \
-  'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,}|gho_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|xox[bapors]-[A-Za-z0-9-]{10,}|sk_(live|test)_[A-Za-z0-9]{10,}|sk-(proj|ant)-[A-Za-z0-9_-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----' \
+  'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,}|gho_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|xox[bapors]-[A-Za-z0-9-]{10,}|sk_(live|test)_[A-Za-z0-9]{10,}|sk-(proj|ant)-[A-Za-z0-9_-]{10,}|eyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----' \
   'EXAMPLE|FAKE|\*\*\*|denylist:allow'
 
 # IP público real (exclui ranges de documentação RFC 5737, privadas, reservadas,
@@ -71,7 +71,7 @@ scan_pattern "IP" \
 
 # hosts internos por TLD corporativo
 scan_pattern "INTERNAL-HOST" \
-  '[A-Za-z0-9.-]+\.(internal|corp|intranet|lan)\b'
+  '[A-Za-z0-9.-]+\.(internal|corp|intranet|lan|priv|private)\b'
 
 # ---------- wordlist sensível (env ou arquivo local gitignored) ---------------
 
