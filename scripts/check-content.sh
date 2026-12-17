@@ -69,9 +69,9 @@ scan_pattern "IP" \
   '\b[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b' \
   '\b(192\.0\.2\.|198\.51\.100\.|203\.0\.113\.|10\.|172\.(1[6-9]|2[0-9]|3[01])\.|192\.168\.|127\.|169\.254\.|0\.0\.0\.0|255\.)|data:image|\.svg:'
 
-# hosts internos por TLD corporativo
+# hosts internos por TLD corporativo (não casa subdomínio no meio de um domínio público)
 scan_pattern "INTERNAL-HOST" \
-  '[A-Za-z0-9.-]+\.(internal|corp|intranet|lan|priv|private)\b'
+  '[A-Za-z0-9.-]+\.(internal|corp|intranet|lan|priv|private)([^A-Za-z0-9.-]|$)'
 
 # ---------- wordlist sensível (env ou arquivo local gitignored) ---------------
 
