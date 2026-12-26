@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: "Segurança em Produção, Monitoramento e Alertas"
-sidebar_label: "📡  Segurança em Produção"
+sidebar_label: "📈  Segurança em Produção"
 description: Proteção em runtime — RASP e WAF, monitoramento contínuo de métricas, alertas proativos e boas práticas de logs em produção
 ---
 

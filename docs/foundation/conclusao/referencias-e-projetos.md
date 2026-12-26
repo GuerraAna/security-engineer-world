@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Referências e Projetos Práticos"
-sidebar_label: "🛠️  Referências e Projetos"
+sidebar_label: "🚀  Referências e Projetos"
 description: "Trilha de projetos práticos e referências para continuar após a Foundation — OWASP Juice Shop, WebGoat, PortSwigger Academy, TryHackMe, PicoCTF, labs de cloud e blue team, frameworks e certificações de entrada"
 ---
 

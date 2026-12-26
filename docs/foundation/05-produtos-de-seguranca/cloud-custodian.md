@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "Cloud Custodian — Guardrails e Baseline de Segurança"
-sidebar_label: "☁️ Cloud Custodian"
+sidebar_label: "🌩️  Cloud Custodian"
 description: Guardrails automatizados em nuvem com Cloud Custodian — políticas de conformidade em tempo real, baseline de segurança e remediação automática de recursos fora do padrão
 ---
 

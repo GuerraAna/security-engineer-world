@@ -3,7 +3,7 @@
 # 🛡️ Security Engineer World
 
 **Documentação pessoal de estudos da trilha de Security Engineering**
-Foundation → Trainee → Expert → Master
+Foundation → Trained → Expert → Master
 
 [![Site](https://img.shields.io/badge/site-guerraana.github.io-7C3AED?style=for-the-badge)](https://guerraana.github.io/security-engineer-world/)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/GuerraAna/security-engineer-world/deploy.yml?branch=main&style=for-the-badge&label=deploy)](https://github.com/GuerraAna/security-engineer-world/actions/workflows/deploy.yml)
@@ -51,7 +51,7 @@ A trilha é organizada como uma jornada de jogo: cada etapa é um **nível (LVL)
 | Etapa | Status | Foco |
 |---|---|---|
 | **LVL 01 · Foundation** | ✅ Concluída | Fundamentos de segurança, Shift Left, risco, produtos, pentest, autenticação, logs, criptografia, threat modeling |
-| **LVL 02 · Trainee** | 🔒 Bloqueado | Desbloqueia ao iniciar a etapa |
+| **LVL 02 · Trained** | 🚧 Em construção | Etapa iniciada — documentação em construção |
 | **LVL 03 · Expert** | 🔒 Bloqueado | Desbloqueia ao iniciar a etapa |
 | **LVL 04 · Master** | 🔒 Bloqueado | Desbloqueia ao iniciar a etapa |
 
@@ -125,6 +125,8 @@ deploy ──────► só roda se build + security-checks passarem
 
 ## 🚀 Rodando localmente
 
+**Pré-requisito:** Node.js 18+.
+
 ```bash
 npm install        # instala dependências (+ ativa o pre-commit hook)
 npm start          # dev server em http://localhost:3000/security-engineer-world/
@@ -134,6 +136,30 @@ npm run typecheck  # checa tipos TS
 ```
 
 > ⚠️ `npm run build` **sem** `| tail` — o pipe mascara o exit code e esconde falhas do build.
+
+### Visualizando uma branch de desenvolvimento
+
+Para testar alterações de uma PR ou branch em andamento (ex.: `develop` ou `feat/<nome>`) antes do merge:
+
+```bash
+git fetch origin
+git checkout feat/<nome-da-branch>
+git pull origin feat/<nome-da-branch>
+
+npm install        # garante dependências e pre-commit hook atualizados
+npm start          # abre em http://localhost:3000/security-engineer-world/ com hot reload
+```
+
+Se quiser testar também a **busca local** ou conferir o site exatamente como vai para o GitHub Pages, rode o build de produção:
+
+```bash
+npm run build
+npm run serve
+```
+
+> 💡 No `npm start`, o plugin de busca local não indexa — a busca só fica ativa no `npm run build` + `npm run serve`.
+
+Quando terminar de revisar, volte para a branch principal com `git checkout main`.
 
 ## 📁 Estrutura do repositório
 
@@ -177,7 +203,7 @@ feat/* ──► PR → develop ──► PR → main ──► deploy automáti
 - [x] LVL 01 · Foundation — 14 blocos + revisões + conclusão
 - [x] Pipeline de segurança no CI (gitleaks + denylist)
 - [x] Arsenal de ferramentas na home
-- [ ] LVL 02 · Trainee
+- [ ] LVL 02 · Trained (em construção)
 - [ ] LVL 03 · Expert
 - [ ] LVL 04 · Master
 - [ ] Hardening contínuo do agente de IA (novas armadilhas, hooks de enforcement)

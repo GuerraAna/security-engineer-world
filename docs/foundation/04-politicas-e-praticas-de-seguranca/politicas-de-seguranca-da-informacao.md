@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Políticas de Segurança da Informação"
-sidebar_label: "📋 Políticas de Segurança"
+sidebar_label: "📑  Políticas de Segurança"
 description: As políticas fundamentais — hardening, patch management, desenvolvimento seguro, pentest, governança contínua e tratamento de incidentes — e a conformidade regulatória que elas sustentam
 ---
 

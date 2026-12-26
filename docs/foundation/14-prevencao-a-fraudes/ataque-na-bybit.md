@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: "Caso Bybit — Anatomia de um Mega-Ataque"
-sidebar_label: 🥷 Ataque na Bybit
+sidebar_label: 🪙  Ataque na Bybit
 description: O roubo de ~US$1,5 bi em ETH (fev/2025) — engenharia social contra desenvolvedores, supply chain comprometida e por que multiassinatura não bastou
 ---
 

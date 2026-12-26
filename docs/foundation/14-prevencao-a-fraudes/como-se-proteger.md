@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: "Como se Proteger — Prevenção, Detecção, Remediação"
-sidebar_label: 🛡️ Como se Proteger
+sidebar_label: 🦺  Como se Proteger
 description: A estratégia antifraude em 3 pilares — security by design, detecção em tempo real com ML e biometria comportamental, e por que remediação é a parte cara
 ---
 

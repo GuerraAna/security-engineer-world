@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: "SCA — Software Composition Analysis"
-sidebar_label: "🧩  SCA"
+sidebar_label: "🧱  SCA"
 description: Análise de composição de software — scan de bibliotecas e dependências, vulnerabilidades conhecidas, árvore de dependências e SBOM
 ---
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Qualys VMDR — Vulnerabilidades e Compliance Check"
-sidebar_label: "🛡️ Qualys VMDR"
+sidebar_label: "🛰️  Qualys VMDR"
 description: Gestão de vulnerabilidades de infraestrutura com Qualys VMDR — CVE × QID, compliance check por baselines, correlação GRC + CMDB e cobertura via agentes
 ---
 

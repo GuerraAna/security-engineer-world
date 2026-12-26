@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Missão 02 — IDOR: a cesta de outro usuário"
-sidebar_label: "🎯  Missão 02 · IDOR no Basket"
+sidebar_label: "🚩  Missão 02 · IDOR no Basket"
 description: Segundo exercício do lab — reusar o fluxo HTTP history → Repeater para trocar o id do recurso no path e ler a cesta de compras de outro usuário (IDOR, OWASP A01 Broken Access Control, CWE-639)
 ---
 

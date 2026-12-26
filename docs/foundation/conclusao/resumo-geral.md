@@ -149,7 +149,7 @@ Modelagem antecipa; fraude é o que sobra quando tudo falha (13 → 14)
 - [ ] Refazer os 4 simulados de bloco (40 questões cada) mirando 90%+
 - [ ] Fazer o [simulado final de 100 questões](/docs/foundation/conclusao/quiz-100-questoes)
 - [ ] Escolher 1 projeto prático da [trilha de referências](/docs/foundation/conclusao/referencias-e-projetos) e executar
-- [ ] Definir o próximo passo: trilha Trainee / certificação / projeto pessoal
+- [ ] Definir o próximo passo: trilha Trained / certificação / projeto pessoal
 
 ## Referências oficiais
 

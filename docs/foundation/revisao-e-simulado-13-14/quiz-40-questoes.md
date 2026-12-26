@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Quiz de Revisão — 40 Questões"
-sidebar_label: "📝  Quiz — 40 Questões"
+sidebar_label: "✍️  Quiz — 40 Questões"
 description: Simulado de 40 questões cobrindo os blocos 13–14 — Threat Modeling (Four Question Framework) e Prevenção à Fraudes (engenharia social, phishing, golpes físicos, Bybit, 3 pilares antifraude) — com gabarito comentado
 ---
 
