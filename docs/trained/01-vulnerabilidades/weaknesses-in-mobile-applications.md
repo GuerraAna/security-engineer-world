@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: "Weaknesses in Mobile Applications"
-sidebar_label: 📱  Mobile Top 10
+sidebar_label: 📲  Mobile Top 10
 description: "OWASP Mobile Top 10 (2024) — as 10 vulnerabilidades de aplicações móveis (M1–M10): credenciais hardcoded, supply chain, autenticação, validação, comunicação, privacidade, proteção de binário, misconfiguration, storage e criptografia"
 ---
 

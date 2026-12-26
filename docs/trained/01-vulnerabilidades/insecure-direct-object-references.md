@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Insecure Direct Object References (IDOR)"
-sidebar_label: 🪪  IDOR
+sidebar_label: 🔀  IDOR
 description: "Aprofundamento prático em IDOR — Broken Object Level Authorization (BOLA), cenário controlado de API bancária, comparação de código inseguro × seguro com checagem de ownership e roles, boas práticas e checklist de autorização"
 ---
 

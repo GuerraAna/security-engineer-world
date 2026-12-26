@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Improper Input Validation and SQL Injection"
-sidebar_label: 🧪  Input Validation
+sidebar_label: 💉  Input Validation
 description: "Improper Input Validation e SQL Injection — CWE-20 como causa raiz da família Injection, CWE-89, laboratório de busca de funcionários com enumeração via UNION, prepared statements × concatenação, erros que vazam informação (CWE-209) e checklist defensivo"
 ---
 

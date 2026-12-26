@@ -152,7 +152,11 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Unrestricted Upload of File with Dangerous Type and XSS](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/unrestricted-file-upload-and-xss): Upload irrestrito (CWE-434) em cadeia com XSS (CWE-79) — stored XSS via arquivo servido, correções ASP.NET Core (RequestSizeLimit + allowlist), magic bytes × extensão, domínio segregado + nosniff e checklist defensivo.
 - [Improper Neutralization of CRLF Sequences ('CRLF Injection')](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/crlf-injection): CRLF Injection (CWE-93) — HTTP Response Splitting (CWE-113) e log injection (CWE-117), exemplo de %0D%0A dividindo headers, defesas com sanitização de \r\n, APIs de header, output encoding e CSP.
 - [Weaknesses in Mobile Applications](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/weaknesses-in-mobile-applications): OWASP Mobile Top 10 (2024) — M1 a M10: credenciais hardcoded, supply chain (SCA), autenticação fraca, validação, comunicação insegura, privacidade, proteção de binário, misconfiguration, storage e criptografia, com cross-links para Foundation e boas práticas mobile.
-- [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/quiz-40-questoes): Simulado do módulo 01 — Vulnerabilidades — cobrindo CWE×CVE, IDOR/BOLA, SQL Injection, Business Logic, Access Control, Upload+XSS, CRLF e Mobile Top 10 — com gabarito comentado.
+
+### Revisão e Simulado (01)
+
+- [Resumo (01)](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-01/resumo): Revisão do bloco 01 — relação N:N CWE×CVE e triagem, IDOR/BOLA (object × function level), CWE-20 → CWE-89, business logic e verificação antes de conceder, cookie em Base64 e flags, cadeia upload → XSS → recursos, CRLF em headers e logs, Mobile Top 10 e "território hostil".
+- [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-01/quiz-40-questoes): Simulado do módulo 01 — Vulnerabilidades — cobrindo CWE×CVE, IDOR/BOLA, SQL Injection, Business Logic, Access Control, Upload+XSS, CRLF e Mobile Top 10 — com gabarito comentado.
 
 ## Laboratório
 

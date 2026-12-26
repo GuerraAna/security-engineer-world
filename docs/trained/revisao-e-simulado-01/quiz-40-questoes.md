@@ -1,5 +1,5 @@
 ---
-sidebar_position: 9
+sidebar_position: 2
 title: "Quiz — 40 Questões"
 sidebar_label: "✍️  Quiz — 40 Questões"
 description: "Simulado de 40 questões cobrindo o módulo 01 — Vulnerabilidades: CWE×CVE, IDOR, SQL Injection, Business Logic, Access Control, Upload+XSS, CRLF e Mobile Top 10 — com gabarito comentado"
