@@ -145,6 +145,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ### 01 — Vulnerabilidades
 
 - [CWE vs CVE: Entendendo as Diferenças e Relações](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/cwe-vs-cve): Aprofundamento na analogia médica, anatomia de CWE/CVE, relação N:N com caso real Log4Shell (CVE-2021-44228) e aplicação prática em SAST, SCA e DAST.
+- [Insecure Direct Object References (IDOR)](https://guerraana.github.io/security-engineer-world/docs/trained/vulnerabilidades/insecure-direct-object-references): Aprofundamento prático em IDOR/BOLA — autenticação × autorização, CWE-639, OWASP API1:2023 e A01, cenário controlado de API bancária, código inseguro × seguro com checagem de ownership/roles, boas práticas (UUID, deny by default) e checklist de autorização.
 
 ## Laboratório
 
