@@ -1,14 +1,14 @@
 ---
 sidebar_position: 3
-title: "Improper Input Validation"
+title: "Improper Input Validation and SQL Injection"
 sidebar_label: 🧪  Input Validation
-description: "Validação imprópria de entradas como causa raiz da família Injection — CWE-20 × CWE-89, laboratório de busca de funcionários com enumeração via UNION, prepared statements × concatenação, erros que vazam informação (CWE-209) e checklist defensivo"
+description: "Improper Input Validation e SQL Injection — CWE-20 como causa raiz da família Injection, CWE-89, laboratório de busca de funcionários com enumeração via UNION, prepared statements × concatenação, erros que vazam informação (CWE-209) e checklist defensivo"
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-# Improper Input Validation
+# Improper Input Validation and SQL Injection
 
 :::info Base do Foundation
 O conceito de **validação de entradas** como defesa primária já foi coberto em [Validação de Entradas e Segurança](/docs/foundation/validacao-de-entrada/validacao-de-entradas), e a primeira exploração prática de SQL Injection apareceu na [Missão 01 — Intercept e SQLi](/docs/laboratorio/exercicios/missao-01-intercept-e-sqli) do laboratório. Aqui aprofundamos a vulnerabilidade como padrão de engenharia: por que a falta de validação vira injeção, como as respostas do servidor revelam a falha e como projetar a defesa em camadas.
