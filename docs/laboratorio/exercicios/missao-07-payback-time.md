@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: "Missão 07 — Payback Time: a loja te deve dinheiro"
-sidebar_label: "🎯  Missão 07 · Payback Time"
+sidebar_label: "🚩  Missão 07 · Payback Time"
 description: "Sétimo exercício do lab — falha de lógica de negócio: enviar quantity negativa no PUT /api/BasketItems para criar total negativo e receber dinheiro da loja (validação semântica, OWASP A04, CWE-840)"
 ---
 

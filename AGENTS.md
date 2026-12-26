@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Documentação pessoal de estudos de Security Engineering, organizada pelas
-etapas de uma trilha de estudos (Foundation → Trainee → Expert → Master, até 2028).
+etapas de uma trilha de estudos (Foundation → Trained → Expert → Master, até 2028).
 Site estático com [Docusaurus](https://docusaurus.io). Conteúdo defensivo e
 educacional — técnicas de ataque aparecem no contexto de detecção/defesa.
 

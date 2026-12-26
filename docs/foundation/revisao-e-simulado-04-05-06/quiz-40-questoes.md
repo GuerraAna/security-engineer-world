@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Quiz de Revisão — 40 Questões"
-sidebar_label: "📝  Quiz — 40 Questões"
+sidebar_label: "✍️  Quiz — 40 Questões"
 description: Simulado de 40 questões cobrindo os blocos 04–06 — Políticas e Práticas de Segurança, Produtos de Segurança e Testes de Penetração — com gabarito comentado
 ---
 

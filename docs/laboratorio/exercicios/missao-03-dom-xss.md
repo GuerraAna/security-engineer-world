@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Missão 03 — DOM XSS: JavaScript na busca"
-sidebar_label: "🎯  Missão 03 · DOM XSS"
+sidebar_label: "🚩  Missão 03 · DOM XSS"
 description: Terceiro exercício do lab — injetar HTML/JavaScript no campo de busca do Juice Shop e executar código no browser (DOM XSS, CWE-79, OWASP A03) — o primeiro ataque client-side da trilha prática
 ---
 

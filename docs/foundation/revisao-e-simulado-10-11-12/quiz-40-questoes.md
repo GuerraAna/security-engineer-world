@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Quiz de Revisão — 40 Questões"
-sidebar_label: "📝  Quiz — 40 Questões"
+sidebar_label: "✍️  Quiz — 40 Questões"
 description: Simulado de 40 questões cobrindo os blocos 10–12 — Validação de Entrada, Criptografia e Testes Automatizados de Segurança (SAST, presets, DAST, IAST) — com gabarito comentado
 ---
 

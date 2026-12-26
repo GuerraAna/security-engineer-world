@@ -99,6 +99,7 @@ const config: Config = {
           items: [
             {label: 'Introdução', to: '/docs/intro'},
             {label: 'Foundation', to: '/docs/foundation'},
+            {label: 'Trained', to: '/docs/trained'},
           ],
         },
         {

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Monitoramento de Aplicações — Logs e Observabilidade"
-sidebar_label: "📊 Monitoramento"
+sidebar_label: "👁️  Monitoramento"
 description: Os dois pilares do monitoramento — qualidade de log com os 5W, thresholds e automação de alertas, retenção, rastreabilidade entre camadas e centralização via SIEM
 ---
 
