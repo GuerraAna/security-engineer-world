@@ -31,8 +31,13 @@ npm run serve      # serve o build localmente
 npm run typecheck  # checa TS
 npm audit fix      # só non-breaking — NUNCA `npm audit fix --force`:
                    # regride @docusaurus/core para 3.7.0 (piora, não corrige).
-                   # CVEs da cadeia @docusaurus/* ficam abertas até release
-                   # fixada — dependabot monitora semanalmente
+                   # Deps transitivas com fix publicado fora do range dos pais
+                   # são pinadas via `overrides` no package.json (tinypool 2,
+                   # serialize-javascript 7, websocket-driver 0.8, uuid 11,
+                   # css-what 8, parse5 8). domutils permanece vulnerável:
+                   # o fix só existe no 4.x, que removeu `isTag` e quebra
+                   # css-select 4/5 — esperar cheerio-select/renderkid subirem
+                   # a stack. Dependabot monitora semanalmente.
 ```
 
 ## Convenções de conteúdo (docs/)
