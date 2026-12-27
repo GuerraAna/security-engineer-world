@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "CSRF — Exploração, Impactos e Defesa"
-sidebar_label: "🪤  Exploração e Defesa"
+sidebar_label: "🪤  CSRF — Exploração, Impactos e Defesa"
 description: Aprofundamento em CSRF (CWE-352) — anatomia da exploração no laboratório, impactos (fraude silenciosa, integridade, rastreabilidade) e a defesa comprovada com tokens e rotação de segredos.
 ---
 

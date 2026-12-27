@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "CSRF — Entendendo a Vulnerabilidade"
-sidebar_label: "🎭  CSRF"
+sidebar_label: "🎭  CSRF — Entendendo a Vulnerabilidade"
 description: Cross-Site Request Forgery (CWE-352) — o navegador envia cookies de sessão automaticamente e o atacante forja ações em nome da vítima autenticada.
 ---
 
