@@ -167,6 +167,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Proteção de Dados em Trânsito](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/protecao-de-dados-em-transito): HTTPS + TLS (CWE-319) — três garantias do canal (confidencial/íntegro/autenticado), riscos do texto claro (sniffing, credenciais em logs × LGPD, reuso), boas práticas e a dependência de Secure/SameSite em contexto seguro.
 - [Cookies e Local Storage](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/cookies-e-local-storage): Storage no navegador (CWE-922) — cookies/localStorage/sessionStorage como superfície hostil, caso do preço adulterado no localStorage (back-end que confiou no cliente), token referencial e "nunca confie no cliente".
 - [Ataques de Enumeração](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/ataques-de-enumeracao): Enumeração (CWE-204) — descoberta de usuários/recursos por IDs previsíveis na fase de reconhecimento, padrões exploráveis (sequenciais, ABC1), GUID/hash vs autorização, respostas uniformes e a dupla ID imprevisível + ownership.
+- [Ofuscação de Código](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/ofuscacao-de-codigo): Minificação × ofuscação × criptografia (CWE-656) — dificulta, não impede; "se precisa esconder, não deveria estar no front"; onde vale (APK/binários, strings), proxy de API para chaves e custos do uso errado.
 
 ## Laboratório
 
