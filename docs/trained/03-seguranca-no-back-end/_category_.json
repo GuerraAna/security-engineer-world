@@ -1,0 +1,10 @@
+{
+  "label": "⚙️  03 · Segurança no Back-End",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "title": "03 — Segurança no Back-End",
+    "description": "Terceiro bloco do Trained: o lado do servidor que você controla — RBAC e menor privilégio, identidades, dados e a arquitetura que sustenta a segurança.",
+    "slug": "/trained/seguranca-no-back-end"
+  }
+}
