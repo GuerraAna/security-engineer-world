@@ -174,6 +174,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Resumo (02)](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-02/resumo): Revisão do bloco 02 — CSRF (cookie anexado × token por sessão), auth bypass e middleware, session fixation e regeneração de ID, TLS e três garantias, storage hostil e token referencial, enumeração × IDOR, ofuscação ≠ criptografia.
 - [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-02/quiz-40-questoes): Simulado do módulo 02 — Segurança no Front-End — cobrindo CSRF (mecanismo, token por sessão, camadas, impactos), authentication bypass e middleware requireAuth, session fixation e regeneração de ID, TLS e três garantias, storage hostil e token referencial, enumeração × IDOR e ofuscação ≠ criptografia — com gabarito comentado.
 
+### 03 — Segurança no Back-End
+
+- [Gestão de Acessos e Privilégios](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-back-end/gestao-de-acessos-e-privilegios): RBAC + Princípio do Menor Privilégio (CWE-250/732) — permissões por papel, segregação solicitante/aprovador/executor, blast radius limitado, revisão periódica de acessos e auditoria ("quem fez?" × "o que foi feito").
+
 ## Laboratório
 
 - [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
