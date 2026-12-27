@@ -166,6 +166,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Session Fixation](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/session-fixation): CWE-384 — JSESSIONID aceito sem re-vincular ao usuário (demo do cookie trocado rebaixando admin), vetores de captura do session ID, mitigação com migrateSession/newSession no Spring e por que HttpOnly/Secure não bastam.
 - [Proteção de Dados em Trânsito](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/protecao-de-dados-em-transito): HTTPS + TLS (CWE-319) — três garantias do canal (confidencial/íntegro/autenticado), riscos do texto claro (sniffing, credenciais em logs × LGPD, reuso), boas práticas e a dependência de Secure/SameSite em contexto seguro.
 - [Cookies e Local Storage](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/cookies-e-local-storage): Storage no navegador (CWE-922) — cookies/localStorage/sessionStorage como superfície hostil, caso do preço adulterado no localStorage (back-end que confiou no cliente), token referencial e "nunca confie no cliente".
+- [Ataques de Enumeração](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/ataques-de-enumeracao): Enumeração (CWE-204) — descoberta de usuários/recursos por IDs previsíveis na fase de reconhecimento, padrões exploráveis (sequenciais, ABC1), GUID/hash vs autorização, respostas uniformes e a dupla ID imprevisível + ownership.
 
 ## Laboratório
 
