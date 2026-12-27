@@ -172,6 +172,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ### Revisão e Simulado (02)
 
 - [Resumo (02)](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-02/resumo): Revisão do bloco 02 — CSRF (cookie anexado × token por sessão), auth bypass e middleware, session fixation e regeneração de ID, TLS e três garantias, storage hostil e token referencial, enumeração × IDOR, ofuscação ≠ criptografia.
+- [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-02/quiz-40-questoes): Simulado do módulo 02 — Segurança no Front-End — cobrindo CSRF (mecanismo, token por sessão, camadas, impactos), authentication bypass e middleware requireAuth, session fixation e regeneração de ID, TLS e três garantias, storage hostil e token referencial, enumeração × IDOR e ofuscação ≠ criptografia — com gabarito comentado.
 
 ## Laboratório
 
