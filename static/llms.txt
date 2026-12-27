@@ -158,6 +158,11 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Resumo (01)](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-01/resumo): Revisão do bloco 01 — relação N:N CWE×CVE e triagem, IDOR/BOLA (object × function level), CWE-20 → CWE-89, business logic e verificação antes de conceder, cookie em Base64 e flags, cadeia upload → XSS → recursos, CRLF em headers e logs, Mobile Top 10 e "território hostil".
 - [Quiz — 40 Questões](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-01/quiz-40-questoes): Simulado do módulo 01 — Vulnerabilidades — cobrindo CWE×CVE, IDOR/BOLA, SQL Injection, Business Logic, Access Control, Upload+XSS, CRLF e Mobile Top 10 — com gabarito comentado.
 
+### 02 — Segurança no Front-End
+
+- [CSRF — Entendendo a Vulnerabilidade](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/csrf-entendendo-a-vulnerabilidade): Cross-Site Request Forgery (CWE-352) — cookie de sessão anexado automaticamente pelo navegador, request forjado via formulário malicioso, token exposto × flask_wtf.CSRFProtect, SameSite como camada complementar e boas práticas (segredos no cofre, zero trust).
+- [CSRF — Exploração, Impactos e Defesa](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/csrf-exploracao-impactos-e-defesa): Aprofundamento CSRF — anatomia do ataque (input hidden com token visível, ataque.html com isca, auto-exec via JS), impactos (fraude silenciosa, integridade, rastreabilidade), evidência de defesa ("token inválido") e rotação de segredos.
+
 ## Laboratório
 
 - [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
