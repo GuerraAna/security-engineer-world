@@ -177,6 +177,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 ### 03 — Segurança no Back-End
 
 - [Gestão de Acessos e Privilégios](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-back-end/gestao-de-acessos-e-privilegios): RBAC + Princípio do Menor Privilégio (CWE-250/732) — permissões por papel, segregação solicitante/aprovador/executor, blast radius limitado, revisão periódica de acessos e auditoria ("quem fez?" × "o que foi feito").
+- [Criptografia e Tratamento de Dados](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-back-end/criptografia-e-tratamento-de-dados): Aplicação prática (CWE-327/916) — PII e sensibilidade contextual, criptografia × hashing × tokenização, senhas com bcrypt/Argon2 + salt + cost, chaves em cofre/HSM e pontos cegos (logs, backups, .env).
 
 ## Laboratório
 
