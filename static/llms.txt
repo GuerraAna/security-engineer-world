@@ -165,6 +165,7 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Authentication Bypass](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/authentication-bypass): Rota protegida respondendo sem sessão (CWE-306/862, OWASP A01+A07) — /profile × /secrets, confidencialidade comprometida no tripé, correção replicada × middleware requireAuth centralizado, deny by default e autenticado ≠ autorizado.
 - [Session Fixation](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/session-fixation): CWE-384 — JSESSIONID aceito sem re-vincular ao usuário (demo do cookie trocado rebaixando admin), vetores de captura do session ID, mitigação com migrateSession/newSession no Spring e por que HttpOnly/Secure não bastam.
 - [Proteção de Dados em Trânsito](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/protecao-de-dados-em-transito): HTTPS + TLS (CWE-319) — três garantias do canal (confidencial/íntegro/autenticado), riscos do texto claro (sniffing, credenciais em logs × LGPD, reuso), boas práticas e a dependência de Secure/SameSite em contexto seguro.
+- [Cookies e Local Storage](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/cookies-e-local-storage): Storage no navegador (CWE-922) — cookies/localStorage/sessionStorage como superfície hostil, caso do preço adulterado no localStorage (back-end que confiou no cliente), token referencial e "nunca confie no cliente".
 
 ## Laboratório
 
