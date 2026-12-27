@@ -1,0 +1,10 @@
+{
+  "label": "🖥️ 02 · Segurança no Front-End",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "02 — Segurança no Front-End",
+    "description": "Segundo bloco do Trained: vulnerabilidades e defesas do lado do cliente — CSRF, sessões, tokens e a superfície de ataque que roda no navegador do usuário.",
+    "slug": "/trained/seguranca-no-front-end"
+  }
+}
