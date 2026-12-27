@@ -169,6 +169,10 @@ Site: https://guerraana.github.io/security-engineer-world/
 - [Ataques de Enumeração](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/ataques-de-enumeracao): Enumeração (CWE-204) — descoberta de usuários/recursos por IDs previsíveis na fase de reconhecimento, padrões exploráveis (sequenciais, ABC1), GUID/hash vs autorização, respostas uniformes e a dupla ID imprevisível + ownership.
 - [Ofuscação de Código](https://guerraana.github.io/security-engineer-world/docs/trained/seguranca-no-front-end/ofuscacao-de-codigo): Minificação × ofuscação × criptografia (CWE-656) — dificulta, não impede; "se precisa esconder, não deveria estar no front"; onde vale (APK/binários, strings), proxy de API para chaves e custos do uso errado.
 
+### Revisão e Simulado (02)
+
+- [Resumo (02)](https://guerraana.github.io/security-engineer-world/docs/trained/revisao-e-simulado-02/resumo): Revisão do bloco 02 — CSRF (cookie anexado × token por sessão), auth bypass e middleware, session fixation e regeneração de ID, TLS e três garantias, storage hostil e token referencial, enumeração × IDOR, ofuscação ≠ criptografia.
+
 ## Laboratório
 
 - [Configuração do Laboratório](https://guerraana.github.io/security-engineer-world/docs/laboratorio/configuracao-do-lab): Setup do ambiente local — Burp Suite, OWASP ZAP, Juice Shop via Colima/Docker e ferramentas CLI (nmap, nuclei, ffuf, sqlmap, semgrep, trivy, gitleaks, checkov).
