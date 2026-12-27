@@ -120,7 +120,7 @@ Servidor decide, sempre: sessão, permissão, valor, sessão nova    (deny by de
 - [ ] Storage: sem criptografia, manipulável, token referencial, "nunca confie no cliente" — CWE-922
 - [ ] Enumeração: reconhecimento × IDOR, GUID ≠ autorização, respostas uniformes — CWE-204
 - [ ] Ofuscação: ≠ criptografia, só onde o binário mora no cliente, proxy de API — CWE-656
-- [ ] Quiz do bloco 02 — em preparação (esta página ganha um irmão `quiz-*` na position 2)
+- [ ] Quiz do bloco 02 — [40 questões com gabarito comentado](/docs/trained/revisao-e-simulado-02/quiz-40-questoes) na position 2 deste simulado
 
 ## Referências oficiais
 
